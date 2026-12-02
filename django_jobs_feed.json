@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:07:56.304456+00:00",
+  "generated_at": "2026-12-02T00:00:15.723725+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -7,10 +7,10 @@
   ],
   "counts": {
     "python_org": 1,
-    "djangojobboard": 1,
+    "djangojobboard": 3,
     "builtwithdjango": 0,
-    "input_count": 2,
-    "output_count": 2,
+    "input_count": 4,
+    "output_count": 4,
     "duplicates_removed": 0
   },
   "jobs": [
@@ -44,6 +44,82 @@
       "company_url": "https://careers.manychat.com",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://careers.manychat.com&size=128",
       "dedupe_key": "senior python engineer barcelona based relocation support to barcelona|manychat"
+    },
+    {
+      "id": "5146",
+      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+      "company": "Truelogic",
+      "url": "https://djangojobboard.com/5146/senior-full-stack-engineer-pythonreact-advertising-truelogic-software/",
+      "source": "djangojobboard.com",
+      "location": "Remote, Remote; Latin America preferred/eligible",
+      "date_posted": "2026-11-29T00:00:47+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Python",
+        "React",
+        "APIs",
+        "Data pipelines",
+        "AI Workflows",
+        "Pytest",
+        "CI/CD",
+        "Git",
+        "Docker",
+        "Cloud Platforms",
+        "Automated Testing",
+        "Responsive Design",
+        "Accessibility",
+        "Backend Security",
+        "Observability"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Build, ship, and maintain full-stack applications for AI-native digital platforms, working across backend services, data pipelines, APIs, and production frontend interfaces. Translate designs and wireframes into polished applications; collaborate with Product, Design, and Engineering to define requirements and technical solutions; create reusable components, clean and testable code, and technical standards; prototype features, troubleshoot complex systems, and improve observability, resilience, ",
+      "full_offer_text": "Build, ship, and maintain full-stack applications for AI-native digital platforms, working across backend services, data pipelines, APIs, and production frontend interfaces. Translate designs and wireframes into polished applications; collaborate with Product, Design, and Engineering to define requirements and technical solutions; create reusable components, clean and testable code, and technical standards; prototype features, troubleshoot complex systems, and improve observability, resilience, and security. Requirements include 6+ years of professional software development experience, a strong focus on Python for backend services, APIs, and data processing pipelines, production frontend experience with React, API integrations, AI-enabled development and agent-driven workflows, CI/CD, Git, automated testing including Pytest, containerization, and cloud platforms.",
+      "full_offer_html": "<p>Build, ship, and maintain full-stack applications for AI-native digital platforms, working across backend services, data pipelines, APIs, and production frontend interfaces. Translate designs and wireframes into polished applications; collaborate with Product, Design, and Engineering to define requirements and technical solutions; create reusable components, clean and testable code, and technical standards; prototype features, troubleshoot complex systems, and improve observability, resilience, and security. Requirements include 6+ years of professional software development experience, a strong focus on Python for backend services, APIs, and data processing pipelines, production frontend experience with React, API integrations, AI-enabled development and agent-driven workflows, CI/CD, Git, automated testing including Pytest, containerization, and cloud platforms.</p>",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+      "company_url": "https://www.truelogicsoftware.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.truelogicsoftware.com&size=128",
+      "dedupe_key": "senior full stack engineer python react advertising|truelogic"
+    },
+    {
+      "id": "5023",
+      "title": "Senior Software Developer",
+      "company": "Loopio",
+      "url": "https://djangojobboard.com/5023/senior-software-developer-loopio-inc/",
+      "source": "djangojobboard.com",
+      "location": "Remote, Remote",
+      "date_posted": "2026-11-27T00:00:03+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "React",
+        "Python",
+        "Docker",
+        "Flask",
+        "LLM",
+        "NLP",
+        "AWS",
+        "REST APIs",
+        "MySQL",
+        "Elasticsearch",
+        "Databricks",
+        "TypeScript",
+        "Terraform",
+        "Chef",
+        "Cypress"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Loopio is seeking a Senior Software Developer with an AI engineering background to design, build, ship, and operate LLM-based and agentic systems for document understanding. Responsibilities include developing multi-step workflows for parsing, extraction, classification, and cross-document reasoning; partnering with ML practitioners to productionize research prototypes; building evaluation sets and regression suites; conducting data analysis and systematic error analysis; training, fine-tuning, ",
+      "full_offer_text": "Loopio is seeking a Senior Software Developer with an AI engineering background to design, build, ship, and operate LLM-based and agentic systems for document understanding. Responsibilities include developing multi-step workflows for parsing, extraction, classification, and cross-document reasoning; partnering with ML practitioners to productionize research prototypes; building evaluation sets and regression suites; conducting data analysis and systematic error analysis; training, fine-tuning, or distilling models when appropriate; monitoring live AI features and managing cost and latency; evaluating third-party models; creating reusable frameworks and libraries; collaborating with customers and cross-functional teams; mentoring engineers; and leading technical design discussions. Requirements include 4+ years of software development experience, production LLM and agentic pipeline experience, ML/NLP fundamentals, strong Python, REST API and database experience, AWS cloud infrastructure experience, and strong communication and mentoring skills. Backend/API development in Java or PHP is welcome. Preferred experience includes semantic search, RAG, knowledge-graph-grounded retrieval, Elasticsearch, Databricks, React, TypeScript, and Cypress.",
+      "full_offer_html": "<p>Loopio is seeking a Senior Software Developer with an AI engineering background to design, build, ship, and operate LLM-based and agentic systems for document understanding. Responsibilities include developing multi-step workflows for parsing, extraction, classification, and cross-document reasoning; partnering with ML practitioners to productionize research prototypes; building evaluation sets and regression suites; conducting data analysis and systematic error analysis; training, fine-tuning, or distilling models when appropriate; monitoring live AI features and managing cost and latency; evaluating third-party models; creating reusable frameworks and libraries; collaborating with customers and cross-functional teams; mentoring engineers; and leading technical design discussions. Requirements include 4+ years of software development experience, production LLM and agentic pipeline experience, ML/NLP fundamentals, strong Python, REST API and database experience, AWS cloud infrastructure experience, and strong communication and mentoring skills. Backend/API development in Java or PHP is welcome. Preferred experience includes semantic search, RAG, knowledge-graph-grounded retrieval, Elasticsearch, Databricks, React, TypeScript, and Cypress.</p>",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
+      "company_url": "https://loopio.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://loopio.com&size=128",
+      "dedupe_key": "senior software developer|loopio"
     },
     {
       "id": "4794",
