@@ -1,19 +1,47 @@
 {
-  "generated_at": "2026-12-07T17:16:16.122495+00:00",
+  "generated_at": "2026-12-08T16:54:07.305092+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
     "https://builtwithdjango.com/jobs/"
   ],
   "counts": {
-    "python_org": 1,
+    "python_org": 2,
     "djangojobboard": 3,
     "builtwithdjango": 0,
-    "input_count": 4,
-    "output_count": 4,
+    "input_count": 5,
+    "output_count": 5,
     "duplicates_removed": 0
   },
   "jobs": [
+    {
+      "id": "8240",
+      "title": "Junior / Mid-level Python Developer, Pandalogic",
+      "company": "Pandalogic",
+      "url": "https://www.python.org/jobs/8240/",
+      "source": "python.org",
+      "location": "Remote, United States",
+      "date_posted": "2026-11-30T14:05:21.531033+00:00",
+      "salary": "$95,000–$140,000",
+      "employment_type": null,
+      "skills": [
+        "Django",
+        "Python",
+        "REST",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Developer / Engineer"
+      ],
+      "summary": "Job Title Junior / Mid-level Python Developer Job Description Pandalogic is hiring a Python developer for junior through mid-level work. The role is remote or hybrid. It is not a California-based position. It is for someone who can write clear Python, follow a problem through an API or a data task, and ask for help when a design gets larger than the ticket. You would work on services and internal tools that connect information to the software people already use. This is an open role. Base pay is",
+      "full_offer_text": "Job Title Junior / Mid-level Python Developer Job Description Pandalogic is hiring a Python developer for junior through mid-level work. The role is remote or hybrid. It is not a California-based position. It is for someone who can write clear Python, follow a problem through an API or a data task, and ask for help when a design gets larger than the ticket. You would work on services and internal tools that connect information to the software people already use. This is an open role. Base pay is $95,000–$140,000 a year, set by experience within that junior-to-mid range. About us Pandalogic LLC builds intelligent software that connects people, data, and workflows. The aim is to make artificial intelligence a practical, trusted part of everyday business operations. The mission is to design software that helps organizations simplify complexity, connect information, and create better digital experiences. Engineering, cloud architecture, and AI capabilities are treated as parts of the same system: an interface, data access, permissions, and a way to see what happened. The company is based in Irvine, California. This opening is a remote or hybrid role and is not a California job. Responsibilities Write and maintain Python services, scripts, and API endpoints used by product workflows. Turn a messy data or document task into a small, tested piece of software. Debug failures with logs and a short written note about what changed. Review straightforward pull requests and leave comments that another developer can act on. Pair with a more experienced engineer on design choices that affect privacy, retries, or data shape. Requirements About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid and is not based in California. Preferred qualifications A short introduction video, about two to four minutes, sent with the application. A video is a preference, not a requirement. Experience with a web framework, task queue, or data library such as FastAPI, Django, pandas, or a similar tool. Familiarity with SQL, JSON APIs, or cloud file storage. Exposure to language-model or automation features is useful and is not required. Restrictions Telecommuting is OK No Agencies Please Requirements About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid. Contact Info E-mail contact : careers @ pandalogic . us Web : https://www.pandalogic.us/careers/junior-mid-python-developer",
+      "full_offer_html": "<div class=\"job-description\">\n\n        <h2>Job Title </h2>\n\n        Junior / Mid-level Python Developer\n\n        <h2>Job Description</h2>\n\n        <p>Pandalogic is hiring a Python developer for junior through mid-level work. The role is remote or hybrid. It is not a California-based position. It is for someone who can write clear Python, follow a problem through an API or a data task, and ask for help when a design gets larger than the ticket. You would work on services and internal tools that connect information to the software people already use. This is an open role. Base pay is $95,000–$140,000 a year, set by experience within that junior-to-mid range.</p>\n<p>About us\nPandalogic LLC builds intelligent software that connects people, data, and workflows. The aim is to make artificial intelligence a practical, trusted part of everyday business operations.</p>\n<p>The mission is to design software that helps organizations simplify complexity, connect information, and create better digital experiences. Engineering, cloud architecture, and AI capabilities are treated as parts of the same system: an interface, data access, permissions, and a way to see what happened.</p>\n<p>The company is based in Irvine, California. This opening is a remote or hybrid role and is not a California job.</p>\n<p>Responsibilities\nWrite and maintain Python services, scripts, and API endpoints used by product workflows.\nTurn a messy data or document task into a small, tested piece of software.\nDebug failures with logs and a short written note about what changed.\nReview straightforward pull requests and leave comments that another developer can act on.\nPair with a more experienced engineer on design choices that affect privacy, retries, or data shape.\nRequirements\nAbout one to four years of experience building software with Python, including internships or substantial shipped project work.\nComfort reading and changing an existing codebase, not only starting a script from a blank file.\nWorking knowledge of Git, virtual environments, and automated tests.\nAbility to explain a bug, a tradeoff, or a question in plain language.\nThe role is remote or hybrid and is not based in California.\nPreferred qualifications\nA short introduction video, about two to four minutes, sent with the application. A video is a preference, not a requirement.\nExperience with a web framework, task queue, or data library such as FastAPI, Django, pandas, or a similar tool.\nFamiliarity with SQL, JSON APIs, or cloud file storage.\nExposure to language-model or automation features is useful and is not required.</p>\n\n\n        <h2>Restrictions</h2>\n        <ul>\n            \n            <li><strong>Telecommuting is OK</strong></li>\n            \n\n            \n            <li><strong>No Agencies Please</strong></li>\n            \n        </ul>\n\n        \n        <h2>Requirements</h2>\n        <p>About one to four years of experience building software with Python, including internships or substantial shipped project work.\nComfort reading and changing an existing codebase, not only starting a script from a blank file.\nWorking knowledge of Git, virtual environments, and automated tests.\nAbility to explain a bug, a tradeoff, or a question in plain language.\nThe role is remote or hybrid.</p>\n\n        \n\n        \n\n        <h2>Contact Info</h2>\n        <ul>\n            \n\n            <li><strong>E-mail contact</strong>: <a class=\"reference external\" href=\"mailto:careers%40pandalogic.us\">careers<span>@</span>pandalogic<span>.</span>us</a></li>\n\n            \n            <li><strong>Web</strong>: <a class=\"reference external\" href=\"https://www.pandalogic.us/careers/junior-mid-python-developer\">https://www.pandalogic.us/careers/junior-mid-python-developer</a></li>\n            \n        </ul>\n\n        \n\n        \n        \n        \n\n\n    </div><!-- end .job-post-content -->\n\n\n    <div class=\"job-post-meta\">\n        ",
+      "apply_url": null,
+      "company_url": "https://www.pandalogic.us",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.pandalogic.us&size=128",
+      "dedupe_key": "junior mid level python developer|pandalogic"
+    },
     {
       "id": "8180",
       "title": "Senior Python Engineer (Barcelona-based / Relocation support to Barcelona), Manychat",
