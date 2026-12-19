@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:28:06.905170+00:00",
+  "generated_at": "2026-12-19T10:52:51.144225+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -8,9 +8,9 @@
   "counts": {
     "python_org": 2,
     "djangojobboard": 4,
-    "builtwithdjango": 0,
-    "input_count": 6,
-    "output_count": 6,
+    "builtwithdjango": 6,
+    "input_count": 12,
+    "output_count": 12,
     "duplicates_removed": 0
   },
   "jobs": [
@@ -135,7 +135,7 @@
       ],
       "summary": "Job Title Junior / Mid-level Python Developer Job Description Pandalogic is hiring a Python developer for junior through mid-level work. The role is remote or hybrid. It is not a California-based position. It is for someone who can write clear Python, follow a problem through an API or a data task, and ask for help when a design gets larger than the ticket. You would work on services and internal tools that connect information to the software people already use. This is an open role. Base pay is",
       "full_offer_text": "Job Title Junior / Mid-level Python Developer Job Description Pandalogic is hiring a Python developer for junior through mid-level work. The role is remote or hybrid. It is not a California-based position. It is for someone who can write clear Python, follow a problem through an API or a data task, and ask for help when a design gets larger than the ticket. You would work on services and internal tools that connect information to the software people already use. This is an open role. Base pay is $95,000–$140,000 a year, set by experience within that junior-to-mid range. About us Pandalogic LLC builds intelligent software that connects people, data, and workflows. The aim is to make artificial intelligence a practical, trusted part of everyday business operations. The mission is to design software that helps organizations simplify complexity, connect information, and create better digital experiences. Engineering, cloud architecture, and AI capabilities are treated as parts of the same system: an interface, data access, permissions, and a way to see what happened. The company is based in Irvine, California. This opening is a remote or hybrid role and is not a California job. Responsibilities Write and maintain Python services, scripts, and API endpoints used by product workflows. Turn a messy data or document task into a small, tested piece of software. Debug failures with logs and a short written note about what changed. Review straightforward pull requests and leave comments that another developer can act on. Pair with a more experienced engineer on design choices that affect privacy, retries, or data shape. Requirements About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid and is not based in California. Preferred qualifications A short introduction video, about two to four minutes, sent with the application. A video is a preference, not a requirement. Experience with a web framework, task queue, or data library such as FastAPI, Django, pandas, or a similar tool. Familiarity with SQL, JSON APIs, or cloud file storage. Exposure to language-model or automation features is useful and is not required. Restrictions Telecommuting is OK No Agencies Please Requirements About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid. Contact Info E-mail contact: [email protected] Web: https://www.pandalogic.us/careers/junior-mid-python-developer",
-      "full_offer_html": "<h2>Job Title</h2>\n<p>Junior / Mid-level Python Developer</p>\n<h2>Job Description</h2>\n<p>Pandalogic is hiring a Python developer for junior through mid-level work. The role is remote or hybrid. It is not a California-based position. It is for someone who can write clear Python, follow a problem through an API or a data task, and ask for help when a design gets larger than the ticket. You would work on services and internal tools that connect information to the software people already use. This is an open role. Base pay is $95,000–$140,000 a year, set by experience within that junior-to-mid range.</p>\n<p>About us Pandalogic LLC builds intelligent software that connects people, data, and workflows. The aim is to make artificial intelligence a practical, trusted part of everyday business operations.</p>\n<p>The mission is to design software that helps organizations simplify complexity, connect information, and create better digital experiences. Engineering, cloud architecture, and AI capabilities are treated as parts of the same system: an interface, data access, permissions, and a way to see what happened.</p>\n<p>The company is based in Irvine, California. This opening is a remote or hybrid role and is not a California job.</p>\n<p>Responsibilities Write and maintain Python services, scripts, and API endpoints used by product workflows. Turn a messy data or document task into a small, tested piece of software. Debug failures with logs and a short written note about what changed. Review straightforward pull requests and leave comments that another developer can act on. Pair with a more experienced engineer on design choices that affect privacy, retries, or data shape. Requirements About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid and is not based in California. Preferred qualifications A short introduction video, about two to four minutes, sent with the application. A video is a preference, not a requirement. Experience with a web framework, task queue, or data library such as FastAPI, Django, pandas, or a similar tool. Familiarity with SQL, JSON APIs, or cloud file storage. Exposure to language-model or automation features is useful and is not required.</p>\n<h2>Restrictions</h2>\n<ul>\n<li>Telecommuting is OK</li>\n<li>No Agencies Please</li>\n</ul>\n<h2>Requirements</h2>\n<p>About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid.</p>\n<h2>Contact Info</h2>\n<ul>\n<li>E-mail contact: <a href=\"/cdn-cgi/l/email-protection#50333122353522231020313e34313c3f3739337e2523\"><span class=\"__cf_email__\" data-cfemail=\"52313320373720211222333c36333e3d353b317c2721\">[email&#160;protected]</span></a></li>\n<li>Web: <a href=\"https://www.pandalogic.us/careers/junior-mid-python-developer\">https://www.pandalogic.us/careers/junior-mid-python-developer</a></li>\n</ul>",
+      "full_offer_html": "<h2>Job Title</h2>\n<p>Junior / Mid-level Python Developer</p>\n<h2>Job Description</h2>\n<p>Pandalogic is hiring a Python developer for junior through mid-level work. The role is remote or hybrid. It is not a California-based position. It is for someone who can write clear Python, follow a problem through an API or a data task, and ask for help when a design gets larger than the ticket. You would work on services and internal tools that connect information to the software people already use. This is an open role. Base pay is $95,000–$140,000 a year, set by experience within that junior-to-mid range.</p>\n<p>About us Pandalogic LLC builds intelligent software that connects people, data, and workflows. The aim is to make artificial intelligence a practical, trusted part of everyday business operations.</p>\n<p>The mission is to design software that helps organizations simplify complexity, connect information, and create better digital experiences. Engineering, cloud architecture, and AI capabilities are treated as parts of the same system: an interface, data access, permissions, and a way to see what happened.</p>\n<p>The company is based in Irvine, California. This opening is a remote or hybrid role and is not a California job.</p>\n<p>Responsibilities Write and maintain Python services, scripts, and API endpoints used by product workflows. Turn a messy data or document task into a small, tested piece of software. Debug failures with logs and a short written note about what changed. Review straightforward pull requests and leave comments that another developer can act on. Pair with a more experienced engineer on design choices that affect privacy, retries, or data shape. Requirements About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid and is not based in California. Preferred qualifications A short introduction video, about two to four minutes, sent with the application. A video is a preference, not a requirement. Experience with a web framework, task queue, or data library such as FastAPI, Django, pandas, or a similar tool. Familiarity with SQL, JSON APIs, or cloud file storage. Exposure to language-model or automation features is useful and is not required.</p>\n<h2>Restrictions</h2>\n<ul>\n<li>Telecommuting is OK</li>\n<li>No Agencies Please</li>\n</ul>\n<h2>Requirements</h2>\n<p>About one to four years of experience building software with Python, including internships or substantial shipped project work. Comfort reading and changing an existing codebase, not only starting a script from a blank file. Working knowledge of Git, virtual environments, and automated tests. Ability to explain a bug, a tradeoff, or a question in plain language. The role is remote or hybrid.</p>\n<h2>Contact Info</h2>\n<ul>\n<li>E-mail contact: <a href=\"/cdn-cgi/l/email-protection#eb888a998e8e9998ab9b8a858f8a87848c8288c59e98\"><span class=\"__cf_email__\" data-cfemail=\"98fbf9eafdfdeaebd8e8f9f6fcf9f4f7fff1fbb6edeb\">[email&#160;protected]</span></a></li>\n<li>Web: <a href=\"https://www.pandalogic.us/careers/junior-mid-python-developer\">https://www.pandalogic.us/careers/junior-mid-python-developer</a></li>\n</ul>",
       "apply_url": "https://www.pandalogic.us/careers/junior-mid-python-developer",
       "company_url": "https://www.pandalogic.us",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.pandalogic.us&size=128",
@@ -216,6 +216,140 @@
       "company_url": "https://loopio.com",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://loopio.com&size=128",
       "dedupe_key": "senior software developer|loopio"
+    },
+    {
+      "id": "backend-software-engineer",
+      "title": "Backend Software Engineer",
+      "company": "Outset",
+      "url": "https://builtwithdjango.com/jobs/2478/backend-software-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Hybrid · San Francisco, CA, US · 4 days in office",
+      "date_posted": "2026-12-14T17:59:35.889000+00:00",
+      "salary": null,
+      "employment_type": "FULL_TIME",
+      "skills": [],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": null,
+      "full_offer_text": "",
+      "full_offer_html": "",
+      "apply_url": "https://jobs.ashbyhq.com/outset/55d672a5-823b-4ad3-9e06-5c7f8aff529a",
+      "company_url": "https://jobs.ashbyhq.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.ashbyhq.com&size=128",
+      "dedupe_key": "backend software engineer|outset"
+    },
+    {
+      "id": "middle-backend-developer-python",
+      "title": "Middle Backend Developer Python",
+      "company": "MasterBorn",
+      "url": "https://builtwithdjango.com/jobs/2479/middle-backend-developer-python",
+      "source": "builtwithdjango.com",
+      "location": null,
+      "date_posted": "2026-12-10T17:30:33.373000+00:00",
+      "salary": null,
+      "employment_type": "FULL_TIME",
+      "skills": [
+        "Python"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": null,
+      "full_offer_text": "",
+      "full_offer_html": "",
+      "apply_url": "https://jobs.lever.co/masterborn-2/3454b308-4463-4900-a96c-3d293df598c9",
+      "company_url": "https://jobs.lever.co",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.lever.co&size=128",
+      "dedupe_key": "middle backend developer python|masterborn"
+    },
+    {
+      "id": "senior-backend-engineer",
+      "title": "Senior Backend Engineer",
+      "company": "NewtonX",
+      "url": "https://builtwithdjango.com/jobs/2480/senior-backend-engineer",
+      "source": "builtwithdjango.com",
+      "location": null,
+      "date_posted": "2026-12-09T19:25:36.706000+00:00",
+      "salary": null,
+      "employment_type": "FULL_TIME",
+      "skills": [],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": null,
+      "full_offer_text": "",
+      "full_offer_html": "",
+      "apply_url": "https://jobs.ashbyhq.com/newtonx/73094430-16ea-4eaf-a1b7-a942724250c6",
+      "company_url": "https://jobs.ashbyhq.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.ashbyhq.com&size=128",
+      "dedupe_key": "senior backend engineer|newtonx"
+    },
+    {
+      "id": "senior-full-stack-engineer-new-customers",
+      "title": "Senior Full Stack Engineer New Customers",
+      "company": "iwoca",
+      "url": "https://builtwithdjango.com/jobs/2481/senior-full-stack-engineer-new-customers",
+      "source": "builtwithdjango.com",
+      "location": null,
+      "date_posted": "2026-12-08T19:56:00.738000+00:00",
+      "salary": null,
+      "employment_type": "FULL_TIME",
+      "skills": [],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": null,
+      "full_offer_text": "",
+      "full_offer_html": "",
+      "apply_url": "https://jobs.ashbyhq.com/iwoca.co.uk/f3e6e9d8-cf0f-4722-81ec-d842995ec470",
+      "company_url": "https://jobs.ashbyhq.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.ashbyhq.com&size=128",
+      "dedupe_key": "senior full stack engineer new customers|iwoca"
+    },
+    {
+      "id": "staff-software-engineer-tech-lead-netbox-core",
+      "title": "Staff Software Engineer Tech Lead Netbox Core",
+      "company": "NetBox Labs",
+      "url": "https://builtwithdjango.com/jobs/2482/staff-software-engineer-tech-lead-netbox-core",
+      "source": "builtwithdjango.com",
+      "location": null,
+      "date_posted": "2026-11-20T16:26:58.981000+00:00",
+      "salary": null,
+      "employment_type": "FULL_TIME",
+      "skills": [],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": null,
+      "full_offer_text": "",
+      "full_offer_html": "",
+      "apply_url": "https://jobs.ashbyhq.com/netboxlabs/79610104-659b-4a7a-bb21-1817d4d34c5d",
+      "company_url": "https://jobs.ashbyhq.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.ashbyhq.com&size=128",
+      "dedupe_key": "staff software engineer tech lead netbox core|netbox labs"
+    },
+    {
+      "id": "full-stack-engineer-credit-compass",
+      "title": "Full Stack Engineer Credit Compass",
+      "company": "iwoca",
+      "url": "https://builtwithdjango.com/jobs/2483/full-stack-engineer-credit-compass",
+      "source": "builtwithdjango.com",
+      "location": "London, UK (hybrid, one office day per week)",
+      "date_posted": "2026-12-04T17:11:41.375000+00:00",
+      "salary": null,
+      "employment_type": "FULL_TIME",
+      "skills": [],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": null,
+      "full_offer_text": "",
+      "full_offer_html": "",
+      "apply_url": "https://jobs.ashbyhq.com/iwoca.co.uk/67ebda58-bab2-4560-967e-5a4cc038b0cd",
+      "company_url": "https://jobs.ashbyhq.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.ashbyhq.com&size=128",
+      "dedupe_key": "full stack engineer credit compass|iwoca"
     }
   ]
 }
