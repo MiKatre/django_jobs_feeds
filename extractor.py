@@ -95,10 +95,10 @@ def favicon_url(company_url: str | None) -> str | None:
 
 
 def parse_salary(text: str) -> str | None:
-    amount = r"(?:[£$€]\s?)?\d[\d,]*(?:\.\d+)?(?:[kKmM])?"
-    amount_with_currency = r"(?:[£$€]\s?)\d[\d,]*(?:\.\d+)?(?:[kKmM])?"
-    range_pattern = fr"{amount}(?:\s*[–\-]\s*(?:[£$€]\s?)?\d[\d,]*(?:\.\d+)?(?:[kKmM])?)?"
-    range_with_currency = fr"{amount_with_currency}(?:\s*[–\-]\s*(?:[£$€]\s?)?\d[\d,]*(?:\.\d+)?(?:[kKmM])?)?"
+    amount = r"(?:[£$€]\s?)?\d+(?:,\d+)*(?:\.\d+)?(?:[kKmM])?"
+    amount_with_currency = r"(?:[£$€]\s?)\d+(?:,\d+)*(?:\.\d+)?(?:[kKmM])?"
+    range_pattern = fr"{amount}(?:\s*[–\-]\s*(?:[£$€]\s?)?\d+(?:,\d+)*(?:\.\d+)?(?:[kKmM])?)?"
+    range_with_currency = fr"{amount_with_currency}(?:\s*[–\-]\s*(?:[£$€]\s?)?\d+(?:,\d+)*(?:\.\d+)?(?:[kKmM])?)?"
 
     keyword_match = re.search(fr"(?i)(?:salary|compensation)[^\d£$€]{{0,20}}({range_pattern})", text)
     if keyword_match:
@@ -152,7 +152,9 @@ def normalize_date(value: str | None) -> str | None:
 
 
 def normalize_location(value: str | None) -> str | None:
-    raw = strip_tags(value or "")
+    if not isinstance(value, str):
+        return None
+    raw = strip_tags(value)
     if not raw:
         return None
 
@@ -180,7 +182,12 @@ def key_for(title: str | None, company: str | None) -> str:
     return f"{norm(raw_title)}|{norm(company)}"
 
 
-def bwd_company_url(page: str, apply_url: str | None) -> str | None:
+def bwd_company_url(page: str, apply_url: str | None, ld: dict | None = None) -> str | None:
+    org = ld.get("hiringOrganization") if isinstance(ld, dict) and isinstance(ld.get("hiringOrganization"), dict) else {}
+    company_url = canonical_site_url(org.get("sameAs")) if isinstance(org.get("sameAs"), str) else None
+    if company_url:
+        return company_url
+
     image_match = re.search(
         r'<meta property="og:image" content="http://res\.cloudinary\.com/built-with-django/image/upload/[^"]*/user-profile-image-prod/([^"/?]+)"',
         page,
@@ -278,11 +285,58 @@ def bwd_display_title(title: str, company: str | None, full_text: str) -> str:
     return title
 
 
-def normalize_employment_type(value: str | None) -> str | None:
-    raw = strip_tags(value or "")
+def normalize_employment_type(value: str | list | None) -> str | None:
+    if isinstance(value, list):
+        value = next((item for item in value if isinstance(item, str) and item.strip()), None)
+    if not isinstance(value, str):
+        return None
+    raw = strip_tags(value)
     if not raw:
         return None
     return raw.lower().replace("_", "-")
+
+
+def ld_location(ld: dict) -> str | None:
+    job_location = ld.get("jobLocation")
+    if isinstance(job_location, list):
+        job_location = next((item for item in job_location if isinstance(item, dict)), {})
+    if not isinstance(job_location, dict):
+        job_location = {}
+
+    address = job_location.get("address")
+    place: str | None = None
+    if isinstance(address, str):
+        place = strip_tags(address) or None
+    elif isinstance(address, dict):
+        parts: list[str] = []
+        seen: set[str] = set()
+        for field in ("addressLocality", "addressRegion", "addressCountry"):
+            val = address.get(field)
+            if isinstance(val, str):
+                cleaned = strip_tags(val)
+                if cleaned and cleaned.lower() not in seen:
+                    seen.add(cleaned.lower())
+                    parts.append(cleaned)
+        if parts:
+            place = ", ".join(parts)
+
+    if not place:
+        req = ld.get("applicantLocationRequirements")
+        if isinstance(req, list):
+            req = next((item for item in req if isinstance(item, dict)), None)
+        if isinstance(req, dict) and isinstance(req.get("name"), str):
+            place = strip_tags(req["name"]) or None
+
+    remote = str(ld.get("jobLocationType") or "").upper() == "TELECOMMUTE"
+    if place and remote:
+        if "remote" in place.lower():
+            return normalize_location(place)
+        return normalize_location(f"Remote, {place}")
+    if place:
+        return normalize_location(place)
+    if remote:
+        return "Remote"
+    return None
 
 
 def djangojobboard_company_url(ld: dict, apply_url: str | None) -> str | None:
@@ -306,18 +360,7 @@ def djangojobboard_company_url(ld: dict, apply_url: str | None) -> str | None:
 
 
 def djangojobboard_location(ld: dict) -> str | None:
-    job_location = ld.get("jobLocation") if isinstance(ld.get("jobLocation"), dict) else {}
-    address = job_location.get("address") if isinstance(job_location, dict) and isinstance(job_location.get("address"), dict) else {}
-    locality = strip_tags(address.get("addressLocality")) if isinstance(address, dict) and address.get("addressLocality") else None
-    remote = str(ld.get("jobLocationType") or "").upper() == "TELECOMMUTE"
-
-    if locality and remote:
-        return normalize_location(f"Remote, {locality}")
-    if locality:
-        return normalize_location(locality)
-    if remote:
-        return "Remote"
-    return None
+    return ld_location(ld)
 
 
 def parse_python_jobs() -> list[Job]:
@@ -458,6 +501,24 @@ def parse_djangojobboard_jobs() -> list[Job]:
     return jobs
 
 
+def bwd_apply_url(page: str, ld: dict) -> str | None:
+    apply = re.search(
+        r'<a\b[^>]*href="(https?://[^"]+)"[^>]*>\s*Apply(?:\s+for\s+this\s+(?:role|position)|\s+now)\b',
+        page,
+        flags=re.S | re.I,
+    )
+    if apply:
+        return html.unescape(apply.group(1))
+
+    ld_url = ld.get("url")
+    if isinstance(ld_url, str) and ld_url.strip():
+        host = urlparse(ld_url).netloc.lower()
+        if host not in {"builtwithdjango.com", "www.builtwithdjango.com"}:
+            return ld_url.strip()
+
+    return None
+
+
 def parse_bwd_jobs() -> list[Job]:
     listing = fetch(BWD_JOBS)
     jobs: list[Job] = []
@@ -465,19 +526,6 @@ def parse_bwd_jobs() -> list[Job]:
     for href in sorted(set(re.findall(r'href="(/jobs/\d+/[^"]+)"', listing))):
         url = urljoin(BWD_JOBS, href)
         page = fetch(url)
-
-        h1 = re.search(r'<h1 class="text-center">\s*(.*?)\s*</h1>', page, flags=re.S)
-        title = bwd_title(h1.group(1) if h1 else None, url)
-        company = title.split("@", 1)[1].strip() if "@" in title else None
-
-        block = re.search(r'<div class="prose md:prose-lg">\s*(.*?)\s*</div>', page, flags=re.S)
-        full_html = block.group(1) if block else ""
-        full_text = strip_tags(full_html)
-
-        location = re.search(r'Location:\s*</b>\s*(.*?)\s*</p>', page, flags=re.S | re.I)
-        salary = re.search(r'Salary:\s*</b>\s*(.*?)\s*</p>', page, flags=re.S | re.I)
-        posted = re.search(r'Job Posted:\s*<b>(.*?)</b>', page, flags=re.S | re.I)
-        apply = re.search(r'href="(https?://[^"]+)"[^>]*>\s*Apply for this position\s*</a>', page, flags=re.S | re.I)
 
         ld_match = re.search(r'<script type="application/ld\+json">\s*(\{.*?\})\s*</script>', page, flags=re.S)
         ld: dict = {}
@@ -487,10 +535,29 @@ def parse_bwd_jobs() -> list[Job]:
             except Exception:
                 ld = {}
 
-        apply_url = ld.get("url") or (html.unescape(apply.group(1)) if apply else None)
+        h1 = re.search(r"<h1\b[^>]*>\s*(.*?)\s*</h1>", page, flags=re.S | re.I)
+        raw_title = h1.group(1) if h1 else (ld.get("title") if isinstance(ld.get("title"), str) else None)
+        title = bwd_title(raw_title, url)
+        company = title.split("@", 1)[1].strip() if "@" in title else None
+
+        block = re.search(r'<div class="[^"]*\bprose\b[^"]*">\s*(.*?)\s*</div>', page, flags=re.S | re.I)
+        full_html = block.group(1) if block else (ld.get("description") if isinstance(ld.get("description"), str) else "")
+        full_text = strip_tags(full_html)
+
+        location = re.search(r"<dt\b[^>]*>\s*Location\s*</dt>\s*<dd\b[^>]*>\s*(.*?)\s*</dd>", page, flags=re.S | re.I)
+        if not location:
+            location = re.search(r"Location:\s*</b>\s*(.*?)\s*</p>", page, flags=re.S | re.I)
+
+        salary = re.search(r"<dt\b[^>]*>\s*Salary\s*</dt>\s*<dd\b[^>]*>\s*(.*?)\s*</dd>", page, flags=re.S | re.I)
+        if not salary:
+            salary = re.search(r"Salary:\s*</b>\s*(.*?)\s*</p>", page, flags=re.S | re.I)
+
+        posted = re.search(r"Job Posted:\s*<b>(.*?)</b>", page, flags=re.S | re.I)
+
+        apply_url = bwd_apply_url(page, ld)
         company_name = ((ld.get("hiringOrganization", {}) or {}).get("name") if isinstance(ld.get("hiringOrganization", {}), dict) else None) or company
         title = bwd_display_title(title, company_name, full_text)
-        company_url = bwd_company_url(page, apply_url)
+        company_url = bwd_company_url(page, apply_url, ld)
 
         job = Job(
             id=urlparse(url).path.rstrip("/").split("/")[-1],
@@ -498,10 +565,10 @@ def parse_bwd_jobs() -> list[Job]:
             company=company_name,
             url=url,
             source="builtwithdjango.com",
-            location=normalize_location(strip_tags(location.group(1)) if location else ((ld.get("jobLocation", {}) or {}).get("address") if isinstance(ld.get("jobLocation", {}), dict) else None)),
+            location=normalize_location(strip_tags(location.group(1))) if location else ld_location(ld),
             date_posted=normalize_date(ld.get("datePosted") or (strip_tags(posted.group(1)) if posted else None)),
-            salary=parse_salary(strip_tags(salary.group(1))) if salary else None,
-            employment_type=ld.get("employmentType") or parse_employment(full_text),
+            salary=parse_salary(strip_tags(salary.group(1))) if salary else parse_salary(full_text),
+            employment_type=normalize_employment_type(ld.get("employmentType")) or parse_employment(full_text),
             skills=skills_from_text(f"{title}\n{full_text}"),
             categories=["Django Job Board"],
             summary=full_text[:500] if full_text else None,

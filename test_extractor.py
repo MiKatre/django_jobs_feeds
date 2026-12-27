@@ -57,6 +57,7 @@ class ExtractorUnitTests(unittest.TestCase):
         self.assertEqual(parse_salary("Salary: $120,000 - $150,000"), "$120,000 - $150,000")
         self.assertEqual(parse_salary("Salary: £47,922 + profit share per year"), "£47,922")
         self.assertEqual(parse_salary("Deal: £70k - £90k + Up to 2% Equity"), "£70k - £90k")
+        self.assertEqual(parse_salary("The annual salary is $160,000–$300,000, plus equity."), "$160,000–$300,000")
 
     def test_parse_python_jobs_keeps_rss_item_when_detail_page_404s(self) -> None:
         rss = """
@@ -221,6 +222,100 @@ class ExtractorUnitTests(unittest.TestCase):
         self.assertEqual(jobs[0].company_url, "https://www.rinse.com")
         self.assertEqual(jobs[0].apply_url, "https://gettjalerts.com/jobs/eaf43cde-bdf4-4873-858d-fc6f27da6a65")
         self.assertIn("url=https://www.rinse.com", jobs[0].image_url)
+
+    def test_parse_bwd_jobs_handles_redesigned_markup_and_postal_address(self) -> None:
+        listing = '<a href="/jobs/2478/backend-software-engineer">Backend Software Engineer</a>'
+        page = """
+        <h1 class="bw-heading-lg mt-6">Backend Software Engineer</h1>
+        <a class="bw-button bw-button-primary w-full"
+           href="https://jobs.ashbyhq.com/outset/55d672a5?utm_source=builtwithdjango.com"
+           target="_blank">
+          Apply for this role
+        </a>
+        <dl>
+          <div>
+            <dt>Location</dt>
+            <dd>Hybrid · San Francisco, CA, US · 4 days in office</dd>
+          </div>
+          <div>
+            <dt>Salary</dt>
+            <dd>$160,000 - $300,000</dd>
+          </div>
+        </dl>
+        <div class="bw-prose prose max-w-none md:prose-lg">
+          <p>Outset runs AI interviews using Django and PostgreSQL.</p>
+        </div>
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "JobPosting",
+          "title": "Backend Software Engineer",
+          "description": "<p>Outset runs AI interviews using Django and PostgreSQL.</p>",
+          "datePosted": "2026-12-14T17:59:35.889000+00:00",
+          "url": "https://builtwithdjango.com/jobs/2478/backend-software-engineer",
+          "hiringOrganization": {"@type": "Organization", "name": "Outset", "sameAs": "https://outset.ai/"},
+          "employmentType": "FULL_TIME",
+          "jobLocation": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "San Francisco",
+              "addressRegion": "CA",
+              "addressCountry": "United States"
+            }
+          }
+        }
+        </script>
+        """
+
+        with patch("extractor.fetch", side_effect=[listing, page]):
+            jobs = parse_bwd_jobs()
+
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0].title, "Backend Software Engineer")
+        self.assertEqual(jobs[0].company, "Outset")
+        self.assertEqual(jobs[0].location, "Hybrid · San Francisco, CA, US · 4 days in office")
+        self.assertEqual(jobs[0].salary, "$160,000 - $300,000")
+        self.assertEqual(jobs[0].employment_type, "full-time")
+        self.assertEqual(jobs[0].apply_url, "https://jobs.ashbyhq.com/outset/55d672a5?utm_source=builtwithdjango.com")
+        self.assertEqual(jobs[0].company_url, "https://outset.ai")
+        self.assertIn("Django", jobs[0].skills)
+
+    def test_parse_bwd_jobs_falls_back_to_postal_address_dict(self) -> None:
+        listing = '<a href="/jobs/2479/middle-backend-developer-python">Middle Backend Developer</a>'
+        page = """
+        <h1 class="bw-heading-lg mt-6">Middle Backend Developer (Python)</h1>
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "JobPosting",
+          "title": "Middle Backend Developer (Python)",
+          "description": "<p>Write Python and Django APIs.</p>",
+          "datePosted": "2026-12-10T17:30:33.373000+00:00",
+          "url": "https://builtwithdjango.com/jobs/2479/middle-backend-developer-python",
+          "hiringOrganization": {"@type": "Organization", "name": "MasterBorn", "sameAs": "https://masterborn.com/"},
+          "employmentType": "FULL_TIME",
+          "jobLocation": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Wrocław",
+              "addressCountry": "Poland"
+            }
+          },
+          "jobLocationType": "TELECOMMUTE"
+        }
+        </script>
+        """
+
+        with patch("extractor.fetch", side_effect=[listing, page]):
+            jobs = parse_bwd_jobs()
+
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0].location, "Remote, Wrocław, Poland")
+        self.assertEqual(jobs[0].full_offer_text, "Write Python and Django APIs.")
+        self.assertIsNone(jobs[0].apply_url)
+        self.assertEqual(jobs[0].company_url, "https://masterborn.com")
 
     def test_bwd_title_strips_unmatched_closing_paren(self) -> None:
         self.assertEqual(bwd_title("B2B SaaS) @ <a href=\"\">Weave Bio</a>", "https://builtwithdjango.com/jobs/2378/b2b-saas"), "B2B SaaS @ Weave Bio")
