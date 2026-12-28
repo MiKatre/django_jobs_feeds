@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:04:54.643582+00:00",
+  "generated_at": "2026-12-28T14:34:51.541349+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -8,9 +8,9 @@
   "counts": {
     "python_org": 1,
     "djangojobboard": 2,
-    "builtwithdjango": 9,
-    "input_count": 12,
-    "output_count": 12,
+    "builtwithdjango": 14,
+    "input_count": 17,
+    "output_count": 17,
     "duplicates_removed": 0
   },
   "jobs": [
@@ -357,6 +357,145 @@
       "company_url": "https://plane.so",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://plane.so&size=128",
       "dedupe_key": "staff software engineer|plane"
+    },
+    {
+      "id": "senior-full-stack-software-engineer",
+      "title": "Senior Full Stack Software Engineer",
+      "company": "Formlabs",
+      "url": "https://builtwithdjango.com/jobs/2488/senior-full-stack-software-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Budapest, Hungary (hybrid, 3 office days per week)",
+      "date_posted": "2026-12-21T14:32:35+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Kubernetes",
+        "Docker",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Formlabs makes 3D printers, and its Dashboard connects those printers with customers, their data and their teams. This engineer will help own the Dashboard and the backend behind it, building web applications with Python and Django at the core and customer-facing features in React. You would take projects from technical design through rollout, and have a say in architecture and engineering standards. Formlabs asks for deep Python/Django experience, work with a modern frontend framework such as R",
+      "full_offer_text": "Formlabs makes 3D printers, and its Dashboard connects those printers with customers, their data and their teams. This engineer will help own the Dashboard and the backend behind it, building web applications with Python and Django at the core and customer-facing features in React. You would take projects from technical design through rollout, and have a say in architecture and engineering standards. Formlabs asks for deep Python/Django experience, work with a modern frontend framework such as React, and a record of shipping and maintaining production web applications. Kubernetes, Docker, Kafka, cloud platforms and CI/CD are a bonus. This is a full-time hybrid role in Budapest with three office days a week. The application asks whether you are authorized to work in Hungary. The posting does not list pay; the form asks for your expected gross monthly salary in forints. Benefits include company shares and private health insurance.",
+      "full_offer_html": "<p>Formlabs makes 3D printers, and its Dashboard connects those printers with customers, their data and their teams. This engineer will help own the Dashboard and the backend behind it, building web applications with Python and Django at the core and customer-facing features in React.</p>\n<p>You would take projects from technical design through rollout, and have a say in architecture and engineering standards. Formlabs asks for deep Python/Django experience, work with a modern frontend framework such as React, and a record of shipping and maintaining production web applications. Kubernetes, Docker, Kafka, cloud platforms and CI/CD are a bonus.</p>\n<p>This is a full-time hybrid role in Budapest with three office days a week. The application asks whether you are authorized to work in Hungary. The posting does not list pay; the form asks for your expected gross monthly salary in forints. Benefits include company shares and private health insurance.</p>",
+      "apply_url": "https://careers.formlabs.com/job/8506208/apply/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://formlabs.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://formlabs.com&size=128",
+      "dedupe_key": "senior full stack software engineer|formlabs"
+    },
+    {
+      "id": "senior-software-engineer",
+      "title": "Senior Software Engineer",
+      "company": "Kraken",
+      "url": "https://builtwithdjango.com/jobs/2489/senior-software-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Tokyo, Japan (hybrid, Greater Tokyo Area)",
+      "date_posted": "2026-12-04T02:23:37.331000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "AWS",
+        "Kubernetes",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Kraken builds the software that energy companies use to run their operations. Senior engineers in Tokyo build fault-tolerant services with Python, Django, GraphQL, Celery and PostgreSQL. Depending on the team, that could mean modeling local energy markets, adapting a financial product to new countries or helping bring a client onto the platform. You would lead large milestones, connect work across teams, document rollouts and mentor other engineers. Kraken asks for Python and Django or an equiva",
+      "full_offer_text": "Kraken builds the software that energy companies use to run their operations. Senior engineers in Tokyo build fault-tolerant services with Python, Django, GraphQL, Celery and PostgreSQL. Depending on the team, that could mean modeling local energy markets, adapting a financial product to new countries or helping bring a client onto the platform. You would lead large milestones, connect work across teams, document rollouts and mentor other engineers. Kraken asks for Python and Django or an equivalent web framework, plus domain modeling, GraphQL, asynchronous processing and PostgreSQL. AWS, Terraform, Kubernetes and frontend experience are a bonus. This is a full-time hybrid role. You need the right to work in Japan, because Kraken is not sponsoring visas at the moment, and you must live in or move to the Greater Tokyo Area. The form also asks about your English and Japanese. Pay and the number of office days are not listed. The recruiter says applications will not move forward until they return on January 11.",
+      "full_offer_html": "<p>Kraken builds the software that energy companies use to run their operations. Senior engineers in Tokyo build fault-tolerant services with Python, Django, GraphQL, Celery and PostgreSQL. Depending on the team, that could mean modeling local energy markets, adapting a financial product to new countries or helping bring a client onto the platform.</p>\n<p>You would lead large milestones, connect work across teams, document rollouts and mentor other engineers. Kraken asks for Python and Django or an equivalent web framework, plus domain modeling, GraphQL, asynchronous processing and PostgreSQL. AWS, Terraform, Kubernetes and frontend experience are a bonus.</p>\n<p>This is a full-time hybrid role. You need the right to work in Japan, because Kraken is not sponsoring visas at the moment, and you must live in or move to the Greater Tokyo Area. The form also asks about your English and Japanese. Pay and the number of office days are not listed. The recruiter says applications will not move forward until they return on January 11.</p>",
+      "apply_url": "https://jobs.ashbyhq.com/krakentech/b3750864-725e-4304-b519-b41b343c016a?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://kraken.tech",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kraken.tech&size=128",
+      "dedupe_key": "senior software engineer|kraken"
+    },
+    {
+      "id": "senior-software-engineer-backend",
+      "title": "Senior Software Engineer - Backend",
+      "company": "Nextdoor",
+      "url": "https://builtwithdjango.com/jobs/2490/senior-software-engineer-backend",
+      "source": "builtwithdjango.com",
+      "location": "Dallas, TX, USA (hybrid)",
+      "date_posted": "2026-11-17T21:53:34+00:00",
+      "salary": "$165,000 - $220,000",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "AWS",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Nextdoor runs a neighborhood network for residents, businesses and public agencies in 11 countries. This engineer will work on its backend services. Python/Django is the first item on the posting's list of backend technologies, followed by Kotlin/JVM, SQL, GraphQL, Redis, Postgres, Kafka and AWS. You would improve shared frameworks, build features for your product team and work with product, data science and design on what to ship. Nextdoor asks for at least five years of software engineering, a",
+      "full_offer_text": "Nextdoor runs a neighborhood network for residents, businesses and public agencies in 11 countries. This engineer will work on its backend services. Python/Django is the first item on the posting's list of backend technologies, followed by Kotlin/JVM, SQL, GraphQL, Redis, Postgres, Kafka and AWS. You would improve shared frameworks, build features for your product team and work with product, data science and design on what to ship. Nextdoor asks for at least five years of software engineering, a computer science degree or equivalent experience, and a history of running flexible backend systems at scale. Python or Kotlin experience is preferred. Everyone is expected to use AI tools in their work and take responsibility for the results. This full-time role is hybrid in Dallas. The posting does not say how many office days are expected. The starting base salary is $165,000 to $220,000 a year and may vary by location or level, with equity on top.",
+      "full_offer_html": "<p>Nextdoor runs a neighborhood network for residents, businesses and public agencies in 11 countries. This engineer will work on its backend services. Python/Django is the first item on the posting's list of backend technologies, followed by Kotlin/JVM, SQL, GraphQL, Redis, Postgres, Kafka and AWS.</p>\n<p>You would improve shared frameworks, build features for your product team and work with product, data science and design on what to ship. Nextdoor asks for at least five years of software engineering, a computer science degree or equivalent experience, and a history of running flexible backend systems at scale. Python or Kotlin experience is preferred. Everyone is expected to use AI tools in their work and take responsibility for the results.</p>\n<p>This full-time role is hybrid in Dallas. The posting does not say how many office days are expected. The starting base salary is $165,000 to $220,000 a year and may vary by location or level, with equity on top.</p>",
+      "apply_url": "https://job-boards.greenhouse.io/nextdoor/jobs/8397501?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://nextdoor.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nextdoor.com&size=128",
+      "dedupe_key": "senior software engineer backend|nextdoor"
+    },
+    {
+      "id": "junior-backend-developer-python",
+      "title": "Junior Backend Developer (Python)",
+      "company": "MasterBorn",
+      "url": "https://builtwithdjango.com/jobs/2491/junior-backend-developer-python",
+      "source": "builtwithdjango.com",
+      "location": "Remote · Polish working hours · Wrocław, Poland",
+      "date_posted": "2026-11-03T21:31:39.737000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "REST",
+        "API",
+        "Pytest",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "MasterBorn builds software for US clients in fields such as fintech, sports and medical technology. This junior developer will write and review Python code, document it and turn user stories into working features, with support from experienced teammates. Backend is the main focus, with room to work across the application over time. You need at least six months of commercial Python experience and one project that used Django, including models, views, the ORM and migrations. You should also know R",
+      "full_offer_text": "MasterBorn builds software for US clients in fields such as fintech, sports and medical technology. This junior developer will write and review Python code, document it and turn user stories into working features, with support from experienced teammates. Backend is the main focus, with room to work across the application over time. You need at least six months of commercial Python experience and one project that used Django, including models, views, the ORM and migrations. You should also know REST APIs, SQL and Git, and be able to write code without AI assistance even though AI tools are part of the job. Django REST Framework, Django Admin, Celery and pytest are a plus. The role requires C1 Polish and B2 English. The job is full-time and can be done remotely from Europe on Polish time, or from the Wrocław office if you prefer. Pay is PLN 6,000 to 10,000 plus VAT a month on a B2B contract, or PLN 5,000 to 7,500 gross a month on a Polish civil contract (umowa zlecenie).",
+      "full_offer_html": "<p>MasterBorn builds software for US clients in fields such as fintech, sports and medical technology. This junior developer will write and review Python code, document it and turn user stories into working features, with support from experienced teammates. Backend is the main focus, with room to work across the application over time.</p>\n<p>You need at least six months of commercial Python experience and one project that used Django, including models, views, the ORM and migrations. You should also know REST APIs, SQL and Git, and be able to write code without AI assistance even though AI tools are part of the job. Django REST Framework, Django Admin, Celery and pytest are a plus. The role requires C1 Polish and B2 English.</p>\n<p>The job is full-time and can be done remotely from Europe on Polish time, or from the Wrocław office if you prefer. Pay is PLN 6,000 to 10,000 plus VAT a month on a B2B contract, or PLN 5,000 to 7,500 gross a month on a Polish civil contract (umowa zlecenie).</p>",
+      "apply_url": "https://jobs.lever.co/masterborn-2/d283927e-859f-438d-a75b-04fa1e1b78be?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://masterborn.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://masterborn.com&size=128",
+      "dedupe_key": "junior backend developer python|masterborn"
+    },
+    {
+      "id": "staff-developer-experience-engineer",
+      "title": "Staff Developer Experience Engineer",
+      "company": "Vetcove",
+      "url": "https://builtwithdjango.com/jobs/2492/staff-developer-experience-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Remote · United States",
+      "date_posted": "2026-11-05T14:55:49.390000+00:00",
+      "salary": "$170,000 - $230,000",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Vetcove makes purchasing, home delivery and practice management software for veterinary hospitals. This engineer will improve how its developers work: faster CI and deployments, fewer flaky builds, and coding agents that help with triage, review, testing and releases. You would also set up safe ways for people outside engineering to build their own internal apps. The role calls for comfort working across Vetcove's Python/Django and React/TypeScript codebase and the infrastructure behind it. You ",
+      "full_offer_text": "Vetcove makes purchasing, home delivery and practice management software for veterinary hospitals. This engineer will improve how its developers work: faster CI and deployments, fewer flaky builds, and coding agents that help with triage, review, testing and releases. You would also set up safe ways for people outside engineering to build their own internal apps. The role calls for comfort working across Vetcove's Python/Django and React/TypeScript codebase and the infrastructure behind it. You should have run production systems, improved CI/CD or internal tooling, and used coding agents hands-on. This is a developer tooling job on a Django codebase, not a product feature role. It is full-time and fully remote within the United States, and Vetcove cannot sponsor work visas. The typical US base salary is $170,000 to $230,000 a year; the Colorado range is $190,000 to $210,000. Bonus, equity and benefits are extra.",
+      "full_offer_html": "<p>Vetcove makes purchasing, home delivery and practice management software for veterinary hospitals. This engineer will improve how its developers work: faster CI and deployments, fewer flaky builds, and coding agents that help with triage, review, testing and releases. You would also set up safe ways for people outside engineering to build their own internal apps.</p>\n<p>The role calls for comfort working across Vetcove's Python/Django and React/TypeScript codebase and the infrastructure behind it. You should have run production systems, improved CI/CD or internal tooling, and used coding agents hands-on. This is a developer tooling job on a Django codebase, not a product feature role.</p>\n<p>It is full-time and fully remote within the United States, and Vetcove cannot sponsor work visas. The typical US base salary is $170,000 to $230,000 a year; the Colorado range is $190,000 to $210,000. Bonus, equity and benefits are extra.</p>",
+      "apply_url": "https://jobs.ashbyhq.com/Vetcove/7e3ba522-97e8-4f64-905b-5e4760064499?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.vetcove.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.vetcove.com&size=128",
+      "dedupe_key": "staff developer experience engineer|vetcove"
     }
   ]
 }
