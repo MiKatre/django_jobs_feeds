@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:34:51.541349+00:00",
+  "generated_at": "2026-12-29T13:43:55.058456+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -8,9 +8,9 @@
   "counts": {
     "python_org": 1,
     "djangojobboard": 2,
-    "builtwithdjango": 14,
-    "input_count": 17,
-    "output_count": 17,
+    "builtwithdjango": 19,
+    "input_count": 22,
+    "output_count": 22,
     "duplicates_removed": 0
   },
   "jobs": [
@@ -46,7 +46,45 @@
       "dedupe_key": "senior python engineer barcelona based relocation support to barcelona|manychat"
     },
     {
-      "id": "5983",
+      "id": "3tfrf9",
+      "title": "Senior Software Engineer",
+      "company": "Focus",
+      "url": "https://djangojobboard.com/6077/senior-software-engineer-focus-consulting-llc/",
+      "source": "djangojobboard.com",
+      "location": "Remote — continental United States",
+      "date_posted": "2026-12-24T08:10:39+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Python",
+        "Django",
+        "Flask",
+        "PostgreSQL",
+        "REST APIs",
+        "HTMX",
+        "Alpine.js",
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "ArgoCD",
+        "GitLab",
+        "CI/CD",
+        "AWS GovCloud",
+        "FedRAMP"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Focus is seeking a Senior Software Engineer to help a federal agency replace a decades-old distributed system with a modern centralized platform for adjudicating tens of millions of travel applications annually. The engineer will design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, model and migrate complex data in PostgreSQL, and define documented, versioned API contracts for front-end products and partner teams. The role also contributes to int",
+      "full_offer_text": "Focus is seeking a Senior Software Engineer to help a federal agency replace a decades-old distributed system with a modern centralized platform for adjudicating tens of millions of travel applications annually. The engineer will design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, model and migrate complex data in PostgreSQL, and define documented, versioned API contracts for front-end products and partner teams. The role also contributes to internal interfaces built with HTMX, Alpine.js, and the U.S. Web Design System, with attention to accessibility and usability. Responsibilities span automated testing, CI/CD, containerized deployment to AWS Kubernetes using GitLab and ArgoCD, Terraform-managed infrastructure, security and compliance controls, distributed-system troubleshooting, code reviews, mentorship, and technical liaison work with clients and vendor teams. Qualifications include 5+ years building Python back-end applications and APIs, strong relational database and SQL migration experience, experience with external integrations, CI/CD, containers, AWS, Kubernetes, Terraform, agile delivery, client communication, and distributed application diagnosis. Federal digital service or civic tech experience and familiarity with AWS GovCloud, FedRAMP, and observability tools are preferred. Candidates must be authorized to work in the United States without current or future visa sponsorship and may need to satisfy government background-check or security-clearance requirements.",
+      "full_offer_html": "<p>Focus is seeking a Senior Software Engineer to help a federal agency replace a decades-old distributed system with a modern centralized platform for adjudicating tens of millions of travel applications annually. The engineer will design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, model and migrate complex data in PostgreSQL, and define documented, versioned API contracts for front-end products and partner teams. The role also contributes to internal interfaces built with HTMX, Alpine.js, and the U.S. Web Design System, with attention to accessibility and usability. Responsibilities span automated testing, CI/CD, containerized deployment to AWS Kubernetes using GitLab and ArgoCD, Terraform-managed infrastructure, security and compliance controls, distributed-system troubleshooting, code reviews, mentorship, and technical liaison work with clients and vendor teams. Qualifications include 5+ years building Python back-end applications and APIs, strong relational database and SQL migration experience, experience with external integrations, CI/CD, containers, AWS, Kubernetes, Terraform, agile delivery, client communication, and distributed application diagnosis. Federal digital service or civic tech experience and familiarity with AWS GovCloud, FedRAMP, and observability tools are preferred. Candidates must be authorized to work in the United States without current or future visa sponsorship and may need to satisfy government background-check or security-clearance requirements.</p>",
+      "apply_url": "https://jobicy.com/jobs/171087-senior-software-engineer-42",
+      "company_url": "https://focusconsulting.io",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://focusconsulting.io&size=128",
+      "dedupe_key": "senior software engineer|focus"
+    },
+    {
+      "id": "78kgx9",
       "title": "Senior Software Engineer",
       "company": "Mimic Proxy",
       "url": "https://djangojobboard.com/5983/senior-software-engineer-mimic-proxy/",
@@ -72,44 +110,6 @@
       "company_url": "https://mimicproxy.io",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mimicproxy.io&size=128",
       "dedupe_key": "senior software engineer|mimic proxy"
-    },
-    {
-      "id": "5146",
-      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
-      "company": "Truelogic",
-      "url": "https://djangojobboard.com/5146/senior-full-stack-engineer-pythonreact-advertising-truelogic-software/",
-      "source": "djangojobboard.com",
-      "location": "Remote; Latin America preferred/eligible",
-      "date_posted": "2026-11-29T00:00:47+00:00",
-      "salary": null,
-      "employment_type": "full-time",
-      "skills": [
-        "Python",
-        "React",
-        "APIs",
-        "Data pipelines",
-        "AI Workflows",
-        "Pytest",
-        "CI/CD",
-        "Git",
-        "Docker",
-        "Cloud Platforms",
-        "Automated Testing",
-        "Responsive Design",
-        "Accessibility",
-        "Backend Security",
-        "Observability"
-      ],
-      "categories": [
-        "Django Job Board"
-      ],
-      "summary": "Build, ship, and maintain full-stack applications for AI-native digital platforms, working across backend services, data pipelines, APIs, and production frontend interfaces. Translate designs and wireframes into polished applications; collaborate with Product, Design, and Engineering to define requirements and technical solutions; create reusable components, clean and testable code, and technical standards; prototype features, troubleshoot complex systems, and improve observability, resilience, ",
-      "full_offer_text": "Build, ship, and maintain full-stack applications for AI-native digital platforms, working across backend services, data pipelines, APIs, and production frontend interfaces. Translate designs and wireframes into polished applications; collaborate with Product, Design, and Engineering to define requirements and technical solutions; create reusable components, clean and testable code, and technical standards; prototype features, troubleshoot complex systems, and improve observability, resilience, and security. Requirements include 6+ years of professional software development experience, a strong focus on Python for backend services, APIs, and data processing pipelines, production frontend experience with React, API integrations, AI-enabled development and agent-driven workflows, CI/CD, Git, automated testing including Pytest, containerization, and cloud platforms.",
-      "full_offer_html": "<p>Build, ship, and maintain full-stack applications for AI-native digital platforms, working across backend services, data pipelines, APIs, and production frontend interfaces. Translate designs and wireframes into polished applications; collaborate with Product, Design, and Engineering to define requirements and technical solutions; create reusable components, clean and testable code, and technical standards; prototype features, troubleshoot complex systems, and improve observability, resilience, and security. Requirements include 6+ years of professional software development experience, a strong focus on Python for backend services, APIs, and data processing pipelines, production frontend experience with React, API integrations, AI-enabled development and agent-driven workflows, CI/CD, Git, automated testing including Pytest, containerization, and cloud platforms.</p>",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
-      "company_url": "https://www.truelogicsoftware.com",
-      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.truelogicsoftware.com&size=128",
-      "dedupe_key": "senior full stack engineer python react advertising|truelogic"
     },
     {
       "id": "backend-software-engineer",
@@ -496,6 +496,155 @@
       "company_url": "https://www.vetcove.com",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.vetcove.com&size=128",
       "dedupe_key": "staff developer experience engineer|vetcove"
+    },
+    {
+      "id": "forward-deployed-engineer-inventory-control-tower",
+      "title": "Forward Deployed Engineer - Inventory Control Tower",
+      "company": "Chooch",
+      "url": "https://builtwithdjango.com/jobs/2493/forward-deployed-engineer-inventory-control-tower",
+      "source": "builtwithdjango.com",
+      "location": "Remote · United States, with travel to customer sites",
+      "date_posted": "2026-12-20T00:28:36.048000+00:00",
+      "salary": "$120,000 - $150,000",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "Kubernetes",
+        "Docker",
+        "REST",
+        "API",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Chooch makes Inventory Control Tower, which uses cameras and computer vision to track stock in hospital supply rooms. This engineer will own the product end to end: building features from Django models and APIs to React screens, running releases, and working directly with hospital supply-chain and IT teams. The backend is Python, Django, Django REST Framework, Celery and PostgreSQL, with an OpenAPI contract generated by drf-spectacular. The frontend is React and TypeScript, and deployments go th",
+      "full_offer_text": "Chooch makes Inventory Control Tower, which uses cameras and computer vision to track stock in hospital supply rooms. This engineer will own the product end to end: building features from Django models and APIs to React screens, running releases, and working directly with hospital supply-chain and IT teams. The backend is Python, Django, Django REST Framework, Celery and PostgreSQL, with an OpenAPI contract generated by drf-spectacular. The frontend is React and TypeScript, and deployments go through GitHub Actions, Docker, Kubernetes and Helm. You would also tune slow queries, handle production incidents and, by the second month, take on-call duty. Chooch asks for at least four years of building and running production web applications, strong Django skills (DRF, the ORM and migrations), PostgreSQL query and index work, React, CI/CD and basic Kubernetes. Experience working directly with customers is required. This is a full-time remote role in the United States. Expect some travel to customer sites; Chooch says it will confirm how often during hiring. The base salary is $120,000 to $150,000 a year.",
+      "full_offer_html": "<p>Chooch makes Inventory Control Tower, which uses cameras and computer vision to track stock in hospital supply rooms. This engineer will own the product end to end: building features from Django models and APIs to React screens, running releases, and working directly with hospital supply-chain and IT teams.</p>\n<p>The backend is Python, Django, Django REST Framework, Celery and PostgreSQL, with an OpenAPI contract generated by drf-spectacular. The frontend is React and TypeScript, and deployments go through GitHub Actions, Docker, Kubernetes and Helm. You would also tune slow queries, handle production incidents and, by the second month, take on-call duty.</p>\n<p>Chooch asks for at least four years of building and running production web applications, strong Django skills (DRF, the ORM and migrations), PostgreSQL query and index work, React, CI/CD and basic Kubernetes. Experience working directly with customers is required.</p>\n<p>This is a full-time remote role in the United States. Expect some travel to customer sites; Chooch says it will confirm how often during hiring. The base salary is $120,000 to $150,000 a year.</p>",
+      "apply_url": "https://apply.workable.com/chooch/j/9EB8AE3D06/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.chooch.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chooch.com&size=128",
+      "dedupe_key": "forward deployed engineer inventory control tower|chooch"
+    },
+    {
+      "id": "software-engineer-money-team",
+      "title": "Software Engineer, Money Team",
+      "company": "Rescale",
+      "url": "https://builtwithdjango.com/jobs/2494/software-engineer-money-team",
+      "source": "builtwithdjango.com",
+      "location": "Remote, North America",
+      "date_posted": "2026-12-02T21:34:51.927000+00:00",
+      "salary": "$135,000 - $200,000",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "AWS",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Rescale runs a cloud platform that scientists and engineers use for large simulations. The Money Team works on the financial side of that platform, including usage-based billing, spending visibility, compute economics and tools for tracking cloud provider costs. You need at least two years of web application development with Python, Django and React/TypeScript, plus two years of data engineering, including building and maintaining ETL pipelines. Rescale also asks for strong SQL and data modeling",
+      "full_offer_text": "Rescale runs a cloud platform that scientists and engineers use for large simulations. The Money Team works on the financial side of that platform, including usage-based billing, spending visibility, compute economics and tools for tracking cloud provider costs. You need at least two years of web application development with Python, Django and React/TypeScript, plus two years of data engineering, including building and maintaining ETL pipelines. Rescale also asks for strong SQL and data modeling, familiarity with AWS or Azure, and experience with usage-based billing or internal accounting tools. The work involves precise financial data and close contact with the Finance and Product teams. This is a full-time remote role. The posting gives the location as North America, and the application asks whether you need visa sponsorship to work in the United States. The estimated base salary is $135,000 to $200,000 a year, with equity on top.",
+      "full_offer_html": "<p>Rescale runs a cloud platform that scientists and engineers use for large simulations. The Money Team works on the financial side of that platform, including usage-based billing, spending visibility, compute economics and tools for tracking cloud provider costs.</p>\n<p>You need at least two years of web application development with Python, Django and React/TypeScript, plus two years of data engineering, including building and maintaining ETL pipelines. Rescale also asks for strong SQL and data modeling, familiarity with AWS or Azure, and experience with usage-based billing or internal accounting tools. The work involves precise financial data and close contact with the Finance and Product teams.</p>\n<p>This is a full-time remote role. The posting gives the location as North America, and the application asks whether you need visa sponsorship to work in the United States. The estimated base salary is $135,000 to $200,000 a year, with equity on top.</p>",
+      "apply_url": "https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://rescale.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rescale.com&size=128",
+      "dedupe_key": "software engineer|rescale"
+    },
+    {
+      "id": "backend-python-developer-midsenior-dsp-processing",
+      "title": "Backend Python Developer (Mid/Senior) - DSP Processing",
+      "company": "bmat",
+      "url": "https://builtwithdjango.com/jobs/2495/backend-python-developer-midsenior-dsp-processing",
+      "source": "builtwithdjango.com",
+      "location": "Remote · Spain (Barcelona office available)",
+      "date_posted": "2026-12-28T15:49:58.025000+00:00",
+      "salary": "€33,500",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "AWS",
+        "Docker",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "BMAT turns usage reports from music streaming services into the data used to pay royalties to songwriters, publishers and other rights holders. This developer will build and maintain the Python and Django services and data pipelines that bring in, check and process those reports. You would work with large datasets in PostgreSQL, MongoDB and ClickHouse, improve performance and monitoring, and fix the causes of production problems. The services run in Docker on AWS. BMAT asks for solid Python 3 an",
+      "full_offer_text": "BMAT turns usage reports from music streaming services into the data used to pay royalties to songwriters, publishers and other rights holders. This developer will build and maintain the Python and Django services and data pipelines that bring in, check and process those reports. You would work with large datasets in PostgreSQL, MongoDB and ClickHouse, improve performance and monitoring, and fix the causes of production problems. The services run in Docker on AWS. BMAT asks for solid Python 3 and web framework experience, ideally Django, along with strong SQL, batch processing or data pipelines, testing, Docker and CI/CD. No music industry background is needed. One application covers two levels. Mid-level means around three years of Python backend work in production; senior means around five, including data-intensive systems, and adds technical design and mentoring. The role is full-time and remote in Spain, with an office in Barcelona if you want to use it. Gross annual pay is €33,500 to €48,000 for mid-level and €39,500 to €52,000 for senior.",
+      "full_offer_html": "<p>BMAT turns usage reports from music streaming services into the data used to pay royalties to songwriters, publishers and other rights holders. This developer will build and maintain the Python and Django services and data pipelines that bring in, check and process those reports.</p>\n<p>You would work with large datasets in PostgreSQL, MongoDB and ClickHouse, improve performance and monitoring, and fix the causes of production problems. The services run in Docker on AWS. BMAT asks for solid Python 3 and web framework experience, ideally Django, along with strong SQL, batch processing or data pipelines, testing, Docker and CI/CD. No music industry background is needed.</p>\n<p>One application covers two levels. Mid-level means around three years of Python backend work in production; senior means around five, including data-intensive systems, and adds technical design and mentoring.</p>\n<p>The role is full-time and remote in Spain, with an office in Barcelona if you want to use it. Gross annual pay is €33,500 to €48,000 for mid-level and €39,500 to €52,000 for senior.</p>",
+      "apply_url": "https://apply.workable.com/bmat/j/F1ABAA30A1/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.bmat.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bmat.com&size=128",
+      "dedupe_key": "backend python developer mid senior dsp processing|bmat"
+    },
+    {
+      "id": "full-stack-software-engineer",
+      "title": "Full Stack Software Engineer",
+      "company": "Yodeck",
+      "url": "https://builtwithdjango.com/jobs/2496/full-stack-software-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Athens, Greece (hybrid)",
+      "date_posted": "2026-12-14T12:35:44.948000+00:00",
+      "salary": "€30,800",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "REST",
+        "API",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Yodeck makes software for managing digital signs in places such as shops, schools and stadiums. This engineer will build features across a Python/Django and PostgreSQL backend and a React/TypeScript frontend, covering onboarding, upgrades and checkout as well as a new product. The work includes A/B tests and analytics events, daily code reviews, unit tests, bug fixes and moving older frontend code to React. You would follow your own features from refinement through release and handle any issues ",
+      "full_offer_text": "Yodeck makes software for managing digital signs in places such as shops, schools and stadiums. This engineer will build features across a Python/Django and PostgreSQL backend and a React/TypeScript frontend, covering onboarding, upgrades and checkout as well as a new product. The work includes A/B tests and analytics events, daily code reviews, unit tests, bug fixes and moving older frontend code to React. You would follow your own features from refinement through release and handle any issues that come up afterward. Yodeck asks for at least two years of running production web applications, strong Django skills (the ORM, migrations and REST APIs), PostgreSQL, React and TypeScript. It also expects daily use of AI coding tools, with the ability to test and explain everything you ship, and experience in product or growth engineering. This is a full-time hybrid role in Athens. The posting does not say how many office days are expected. The base salary is €30,800 to €42,000 a year, plus a company bonus scheme and stock options.",
+      "full_offer_html": "<p>Yodeck makes software for managing digital signs in places such as shops, schools and stadiums. This engineer will build features across a Python/Django and PostgreSQL backend and a React/TypeScript frontend, covering onboarding, upgrades and checkout as well as a new product.</p>\n<p>The work includes A/B tests and analytics events, daily code reviews, unit tests, bug fixes and moving older frontend code to React. You would follow your own features from refinement through release and handle any issues that come up afterward.</p>\n<p>Yodeck asks for at least two years of running production web applications, strong Django skills (the ORM, migrations and REST APIs), PostgreSQL, React and TypeScript. It also expects daily use of AI coding tools, with the ability to test and explain everything you ship, and experience in product or growth engineering.</p>\n<p>This is a full-time hybrid role in Athens. The posting does not say how many office days are expected. The base salary is €30,800 to €42,000 a year, plus a company bonus scheme and stock options.</p>",
+      "apply_url": "https://apply.workable.com/yodeck/j/372BD790AB/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.yodeck.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yodeck.com&size=128",
+      "dedupe_key": "full stack software engineer|yodeck"
+    },
+    {
+      "id": "backend-engineer",
+      "title": "Backend Engineer",
+      "company": "uMed",
+      "url": "https://builtwithdjango.com/jobs/2497/backend-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Remote · United Kingdom",
+      "date_posted": "2026-12-15T12:35:59.187000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "AWS",
+        "REST",
+        "API",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "uMed runs a clinical research network that connects patients, electronic health data and research groups. This engineer will join the Application Engineering team and take backend features from scoping and design through to production, with Python and Django at the core of the stack. You would work closely with Product and Design, write tested production code, debug live issues and document what you build. uMed asks for strong Python and Django, REST API design, SQL and relational databases, AWS",
+      "full_offer_text": "uMed runs a clinical research network that connects patients, electronic health data and research groups. This engineer will join the Application Engineering team and take backend features from scoping and design through to production, with Python and Django at the core of the stack. You would work closely with Product and Design, write tested production code, debug live issues and document what you build. uMed asks for strong Python and Django, REST API design, SQL and relational databases, AWS containers and serverless services (or similar cloud experience), message queues and asynchronous processing. It also wants people who already use AI tools in their daily development work. React, TypeScript, Airflow and healthcare experience are a bonus. This is a full-time remote role in the United Kingdom, and the application asks whether you have the right to work there indefinitely. The posting does not list pay; the form asks for your desired salary. Benefits include private health insurance, a pension and 25 days of paid leave.",
+      "full_offer_html": "<p>uMed runs a clinical research network that connects patients, electronic health data and research groups. This engineer will join the Application Engineering team and take backend features from scoping and design through to production, with Python and Django at the core of the stack.</p>\n<p>You would work closely with Product and Design, write tested production code, debug live issues and document what you build. uMed asks for strong Python and Django, REST API design, SQL and relational databases, AWS containers and serverless services (or similar cloud experience), message queues and asynchronous processing. It also wants people who already use AI tools in their daily development work. React, TypeScript, Airflow and healthcare experience are a bonus.</p>\n<p>This is a full-time remote role in the United Kingdom, and the application asks whether you have the right to work there indefinitely. The posting does not list pay; the form asks for your desired salary. Benefits include private health insurance, a pension and 25 days of paid leave.</p>",
+      "apply_url": "https://apply.workable.com/umed/j/AA181437C1/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.umed.io",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.umed.io&size=128",
+      "dedupe_key": "backend engineer|umed"
     }
   ]
 }
