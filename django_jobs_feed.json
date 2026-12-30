@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:43:55.058456+00:00",
+  "generated_at": "2026-12-30T12:57:50.793206+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -7,10 +7,10 @@
   ],
   "counts": {
     "python_org": 1,
-    "djangojobboard": 2,
-    "builtwithdjango": 19,
-    "input_count": 22,
-    "output_count": 22,
+    "djangojobboard": 4,
+    "builtwithdjango": 23,
+    "input_count": 28,
+    "output_count": 28,
     "duplicates_removed": 0
   },
   "jobs": [
@@ -44,6 +44,71 @@
       "company_url": "https://careers.manychat.com",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://careers.manychat.com&size=128",
       "dedupe_key": "senior python engineer barcelona based relocation support to barcelona|manychat"
+    },
+    {
+      "id": "s3x34n",
+      "title": "Engineering Manager",
+      "company": "Vantage",
+      "url": "https://djangojobboard.com/6072/engineering-manager-vantage/",
+      "source": "djangojobboard.com",
+      "location": "Toronto, Ontario, Canada; remote across North America and beyond",
+      "date_posted": "2026-12-26T15:27:35+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Postgresql",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Engineering Manager responsible for leading a mixed-level software engineering team, including hiring, mentoring, performance management, delivery planning, risk management, stakeholder communication, developer velocity, SDLC and CI/CD governance, technical direction, and continuous improvement. The role requires at least 3 years of software engineering management experience and collaboration with product, design, and business stakeholders. Preferred experience includes Celery, RabbitMQ, Redis, ",
+      "full_offer_text": "Engineering Manager responsible for leading a mixed-level software engineering team, including hiring, mentoring, performance management, delivery planning, risk management, stakeholder communication, developer velocity, SDLC and CI/CD governance, technical direction, and continuous improvement. The role requires at least 3 years of software engineering management experience and collaboration with product, design, and business stakeholders. Preferred experience includes Celery, RabbitMQ, Redis, MySQL, PostgreSQL, Django, advertising platform APIs, CI/CD, DevOps, and 7+ years of engineering experience with SaaS platforms.",
+      "full_offer_html": "<p>Engineering Manager responsible for leading a mixed-level software engineering team, including hiring, mentoring, performance management, delivery planning, risk management, stakeholder communication, developer velocity, SDLC and CI/CD governance, technical direction, and continuous improvement. The role requires at least 3 years of software engineering management experience and collaboration with product, design, and business stakeholders. Preferred experience includes Celery, RabbitMQ, Redis, MySQL, PostgreSQL, Django, advertising platform APIs, CI/CD, DevOps, and 7+ years of engineering experience with SaaS platforms.</p>",
+      "apply_url": "https://jobicy.com/jobs/171873-engineering-manager-22",
+      "company_url": "https://gotvantage.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gotvantage.com&size=128",
+      "dedupe_key": "engineering manager|vantage"
+    },
+    {
+      "id": "qhgqxg",
+      "title": "Staff Software Engineer",
+      "company": "Focus",
+      "url": "https://djangojobboard.com/6076/staff-software-engineer-focus-consulting-llc/",
+      "source": "djangojobboard.com",
+      "location": "Remote; continental United States",
+      "date_posted": "2026-12-24T08:11:04+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Python",
+        "Django",
+        "Flask",
+        "PostgreSQL",
+        "HTMX",
+        "Alpine.js",
+        "USWDS",
+        "AWS",
+        "Kubernetes",
+        "GitLab",
+        "ArgoCD",
+        "Terraform",
+        "REST APIs",
+        "CI/CD",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, backed by PostgreSQL, for a federal travel-application adjudication platform. Responsibilities include complex data modeling and SQL migrations from a legacy distributed system, versioned API contract design, internal web interface development with HTMX, Alpine.js, and USWDS, automated testing and CI/CD, containerized AWS/Kubernetes deployments with ArgoCD, Terraform-managed infrastructure, sec",
+      "full_offer_text": "Design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, backed by PostgreSQL, for a federal travel-application adjudication platform. Responsibilities include complex data modeling and SQL migrations from a legacy distributed system, versioned API contract design, internal web interface development with HTMX, Alpine.js, and USWDS, automated testing and CI/CD, containerized AWS/Kubernetes deployments with ArgoCD, Terraform-managed infrastructure, security and compliance automation, troubleshooting across multi-vendor integrations, code reviews, mentoring, and technical liaison work with client and partner teams. Requires 10+ years of Python backend and API development, relational database and migration expertise, distributed systems experience, CI/CD, containers, AWS, Kubernetes, Terraform, agile collaboration, stakeholder communication, and preferably federal digital service, AWS GovCloud, FedRAMP, and observability experience. Applicants must be authorized to work in the United States without current or future visa sponsorship and may need to pass a background check or obtain a security clearance.",
+      "full_offer_html": "<p>Design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, backed by PostgreSQL, for a federal travel-application adjudication platform. Responsibilities include complex data modeling and SQL migrations from a legacy distributed system, versioned API contract design, internal web interface development with HTMX, Alpine.js, and USWDS, automated testing and CI/CD, containerized AWS/Kubernetes deployments with ArgoCD, Terraform-managed infrastructure, security and compliance automation, troubleshooting across multi-vendor integrations, code reviews, mentoring, and technical liaison work with client and partner teams. Requires 10+ years of Python backend and API development, relational database and migration expertise, distributed systems experience, CI/CD, containers, AWS, Kubernetes, Terraform, agile collaboration, stakeholder communication, and preferably federal digital service, AWS GovCloud, FedRAMP, and observability experience. Applicants must be authorized to work in the United States without current or future visa sponsorship and may need to pass a background check or obtain a security clearance.</p>",
+      "apply_url": "https://jobicy.com/jobs/171093-staff-software-engineer-24",
+      "company_url": "https://focusconsulting.io",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://focusconsulting.io&size=128",
+      "dedupe_key": "staff software engineer|focus"
     },
     {
       "id": "3tfrf9",
@@ -84,32 +149,37 @@
       "dedupe_key": "senior software engineer|focus"
     },
     {
-      "id": "78kgx9",
-      "title": "Senior Software Engineer",
-      "company": "Mimic Proxy",
-      "url": "https://djangojobboard.com/5983/senior-software-engineer-mimic-proxy/",
+      "id": "g4bx7t",
+      "title": "Staff Software Engineer",
+      "company": "Spark Advisors",
+      "url": "https://djangojobboard.com/6078/staff-software-engineer-spark-advisors/",
       "source": "djangojobboard.com",
-      "location": "Remote, US",
-      "date_posted": "2026-12-09T22:16:38.268741+00:00",
+      "location": "Remote within the United States",
+      "date_posted": "2026-12-22T07:04:07+00:00",
       "salary": null,
       "employment_type": "full-time",
       "skills": [
-        "JavaScript",
-        "PostgreSQL",
         "Python",
-        "RESTful APIs",
-        "TypeScript"
+        "Django",
+        "JavaScript",
+        "React",
+        "Vue",
+        "AWS",
+        "full-stack development",
+        "System architecture",
+        "Technical leadership",
+        "AI development tools"
       ],
       "categories": [
         "Django Job Board"
       ],
-      "summary": "Job Overview We are looking for an experienced Senior Software Engineer with strong expertise in Python, JavaScript, TypeScript, SQL, and RESTful APIs. The ideal candidate has a solid background in developing scalable, reliable, and maintainable web applications and enjoys solving complex technical challenges. You will be responsible for designing, developing, and maintaining software solutions while collaborating with other engineers and stakeholders to deliver high-quality products. Key Respon",
-      "full_offer_text": "Job Overview We are looking for an experienced Senior Software Engineer with strong expertise in Python, JavaScript, TypeScript, SQL, and RESTful APIs. The ideal candidate has a solid background in developing scalable, reliable, and maintainable web applications and enjoys solving complex technical challenges. You will be responsible for designing, developing, and maintaining software solutions while collaborating with other engineers and stakeholders to deliver high-quality products. Key Responsibilities Design, develop, and maintain scalable full-stack applications. Build and optimize backend services using Python. Develop responsive and maintainable frontend applications using JavaScript and TypeScript. Design, implement, and integrate RESTful APIs. Develop efficient database schemas and optimize SQL queries. Write clean, reusable, well-documented, and testable code. Troubleshoot technical issues and improve application performance, reliability, and security. Participate in code reviews, architectural discussions, and technical decision-making. Collaborate with cross-functional teams to define and deliver technical solutions. Take ownership of features throughout the software development lifecycle. Required Qualifications 5+ years of professional software development experience. Strong proficiency in Python, JavaScript, and TypeScript. Experience developing and integrating RESTful APIs. Solid understanding of relational databases and SQL. Strong knowledge of software architecture, design patterns, and engineering best practices. Experience with Git, automated testing, and debugging. Strong analytical and problem-solving skills. Excellent communication and collaboration skills. Ability to work independently and take ownership of technical deliverables. Preferred Qualifications Experience with Python frameworks such as Django, Flask, or FastAPI. Experience with modern frontend frameworks such as React, Next.js, or Vue.js. Familiarity with PostgreSQL or MySQL. Experience with cloud platforms such as AWS, Azure, or Google Cloud. Familiarity with Docker, CI/CD pipelines, and DevOps practices. Experience with distributed systems or microservices architecture. Experience mentoring other engineers and contributing to technical leadership. How to Apply Please submit your resume along with a brief introduction highlighting your relevant experience, technical expertise, and availability. Links to your GitHub profile or previous projects are welcome.",
-      "full_offer_html": "<h2>Job Overview</h2>\n<p>We are looking for an experienced Senior Software Engineer with strong expertise in Python, JavaScript, TypeScript, SQL, and RESTful APIs. The ideal candidate has a solid background in developing scalable, reliable, and maintainable web applications and enjoys solving complex technical challenges.</p>\n<p>You will be responsible for designing, developing, and maintaining software solutions while collaborating with other engineers and stakeholders to deliver high-quality products.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design, develop, and maintain scalable full-stack applications.</li>\n<li>Build and optimize backend services using Python.</li>\n<li>Develop responsive and maintainable frontend applications using JavaScript and TypeScript.</li>\n<li>Design, implement, and integrate RESTful APIs.</li>\n<li>Develop efficient database schemas and optimize SQL queries.</li>\n<li>Write clean, reusable, well-documented, and testable code.</li>\n<li>Troubleshoot technical issues and improve application performance, reliability, and security.</li>\n<li>Participate in code reviews, architectural discussions, and technical decision-making.</li>\n<li>Collaborate with cross-functional teams to define and deliver technical solutions.</li>\n<li>Take ownership of features throughout the software development lifecycle.</li>\n</ul>\n<h2>Required Qualifications</h2>\n<ul>\n<li>5+ years of professional software development experience.</li>\n<li>Strong proficiency in Python, JavaScript, and TypeScript.</li>\n<li>Experience developing and integrating RESTful APIs.</li>\n<li>Solid understanding of relational databases and SQL.</li>\n<li>Strong knowledge of software architecture, design patterns, and engineering best practices.</li>\n<li>Experience with Git, automated testing, and debugging.</li>\n<li>Strong analytical and problem-solving skills.</li>\n<li>Excellent communication and collaboration skills.</li>\n<li>Ability to work independently and take ownership of technical deliverables.</li>\n</ul>\n<h2>Preferred Qualifications</h2>\n<ul>\n<li>Experience with Python frameworks such as Django, Flask, or FastAPI.</li>\n<li>Experience with modern frontend frameworks such as React, Next.js, or Vue.js.</li>\n<li>Familiarity with PostgreSQL or MySQL.</li>\n<li>Experience with cloud platforms such as AWS, Azure, or Google Cloud.</li>\n<li>Familiarity with Docker, CI/CD pipelines, and DevOps practices.</li>\n<li>Experience with distributed systems or microservices architecture.</li>\n<li>Experience mentoring other engineers and contributing to technical leadership.</li>\n</ul>\n<h2>How to Apply</h2>\n<p>Please submit your resume along with a brief introduction highlighting your relevant experience, technical expertise, and availability. Links to your GitHub profile or previous projects are welcome.</p>",
-      "apply_url": null,
-      "company_url": "https://mimicproxy.io",
-      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mimicproxy.io&size=128",
-      "dedupe_key": "senior software engineer|mimic proxy"
+      "summary": "Spark Advisors is seeking a Staff Software Engineer to drive technical progress for its Medicare broker platform. The role owns significant parts of the technical roadmap and product domain, delivers customer-facing full-stack features, makes system and architectural decisions, manages technical debt, establishes engineering standards, and mentors engineers. The engineer will collaborate closely with product and design leadership to shape scope, tradeoffs, and roadmap decisions, while contributi",
+      "full_offer_text": "Spark Advisors is seeking a Staff Software Engineer to drive technical progress for its Medicare broker platform. The role owns significant parts of the technical roadmap and product domain, delivers customer-facing full-stack features, makes system and architectural decisions, manages technical debt, establishes engineering standards, and mentors engineers. The engineer will collaborate closely with product and design leadership to shape scope, tradeoffs, and roadmap decisions, while contributing to both frontend and backend development. Requirements include 8+ years of professional experience with modern JavaScript or Python/backend web development, meaningful hands-on experience across both frontend and backend, strong product judgment, architectural leadership, communication skills, and experience shipping technically excellent products. Expertise in Django or a similar framework and AWS experience are desirable. The role is remote within approved U.S. locations and does not support international remote work.",
+      "full_offer_html": "<p>Spark Advisors is seeking a Staff Software Engineer to drive technical progress for its Medicare broker platform. The role owns significant parts of the technical roadmap and product domain, delivers customer-facing full-stack features, makes system and architectural decisions, manages technical debt, establishes engineering standards, and mentors engineers. The engineer will collaborate closely with product and design leadership to shape scope, tradeoffs, and roadmap decisions, while contributing to both frontend and backend development. Requirements include 8+ years of professional experience with modern JavaScript or Python/backend web development, meaningful hands-on experience across both frontend and backend, strong product judgment, architectural leadership, communication skills, and experience shipping technically excellent products. Expertise in Django or a similar framework and AWS experience are desirable. The role is remote within approved U.S. locations and does not support international remote work.</p>",
+      "apply_url": "https://jobicy.com/jobs/170373-staff-software-engineer-23",
+      "company_url": "https://www.sparkadvisors.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sparkadvisors.com&size=128",
+      "dedupe_key": "staff software engineer|spark advisors"
     },
     {
       "id": "backend-software-engineer",
@@ -645,6 +715,121 @@
       "company_url": "https://www.umed.io",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.umed.io&size=128",
       "dedupe_key": "backend engineer|umed"
+    },
+    {
+      "id": "senior-backend-engineer-django",
+      "title": "Senior Backend Engineer (Django)",
+      "company": "Photoroom",
+      "url": "https://builtwithdjango.com/jobs/2498/senior-backend-engineer-django",
+      "source": "builtwithdjango.com",
+      "location": "Paris, France (hybrid)",
+      "date_posted": "2026-12-28T17:46:07.772000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Postgresql",
+        "REST",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Photoroom makes AI photo and video tools for online sellers. This engineer will own the pricing system behind all of its products: the iOS, Android and web apps and the API. The work covers architecture, features, release monitoring in Datadog and making existing endpoints faster. The backend ships several times a week. You need at least five years of backend development with Django and Django REST Framework. Photoroom also asks for experience tuning Django queries, running migrations with littl",
+      "full_offer_text": "Photoroom makes AI photo and video tools for online sellers. This engineer will own the pricing system behind all of its products: the iOS, Android and web apps and the API. The work covers architecture, features, release monitoring in Datadog and making existing endpoints faster. The backend ships several times a week. You need at least five years of backend development with Django and Django REST Framework. Photoroom also asks for experience tuning Django queries, running migrations with little downtime, working with a PostgreSQL or MySQL database larger than 100 GB, and handling SaaS subscriptions with tools such as Stripe or RevenueCat. You would design and document APIs directly with frontend engineers. Fluent English is required; French is not. This is a full-time hybrid role in Paris. The posting does not fix the number of office days, but the application asks whether you can come in at least a few days a week. Photoroom says it can sponsor a visa and support relocation for people moving to Paris. The posting gives pay as \"95k to 105k\", without naming the currency or period, plus stock options or BSPCE (French startup share warrants).",
+      "full_offer_html": "<p>Photoroom makes AI photo and video tools for online sellers. This engineer will own the pricing system behind all of its products: the iOS, Android and web apps and the API. The work covers architecture, features, release monitoring in Datadog and making existing endpoints faster. The backend ships several times a week.</p>\n<p>You need at least five years of backend development with Django and Django REST Framework. Photoroom also asks for experience tuning Django queries, running migrations with little downtime, working with a PostgreSQL or MySQL database larger than 100 GB, and handling SaaS subscriptions with tools such as Stripe or RevenueCat. You would design and document APIs directly with frontend engineers. Fluent English is required; French is not.</p>\n<p>This is a full-time hybrid role in Paris. The posting does not fix the number of office days, but the application asks whether you can come in at least a few days a week. Photoroom says it can sponsor a visa and support relocation for people moving to Paris.</p>\n<p>The posting gives pay as \"95k to 105k\", without naming the currency or period, plus stock options or BSPCE (French startup share warrants).</p>",
+      "apply_url": "https://jobs.ashbyhq.com/photoroom/0b858315-5ed3-4200-a398-f3638d1c4a04?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.photoroom.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.photoroom.com&size=128",
+      "dedupe_key": "senior backend engineer django|photoroom"
+    },
+    {
+      "id": "software-engineer-backend-wwe-champions",
+      "title": "Software Engineer (Backend) - WWE Champions",
+      "company": "Scopely",
+      "url": "https://builtwithdjango.com/jobs/2499/software-engineer-backend-wwe-champions",
+      "source": "builtwithdjango.com",
+      "location": "Bangalore, India (hybrid)",
+      "date_posted": "2026-12-21T09:38:58+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "AWS",
+        "Docker",
+        "REST",
+        "API"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "WWE Champions is Scopely's puzzle role-playing game for mobile and PC. This engineer will work in the game's existing Python and Django codebase, building backend features for live events, progression, rewards and social play. The work also includes APIs, background jobs, caching, internal tools, automated tests and production fixes. You would take scoped tasks from implementation through testing and release, alongside product, design, QA and analytics. Scopely asks for at least two years of pro",
+      "full_offer_text": "WWE Champions is Scopely's puzzle role-playing game for mobile and PC. This engineer will work in the game's existing Python and Django codebase, building backend features for live events, progression, rewards and social play. The work also includes APIs, background jobs, caching, internal tools, automated tests and production fixes. You would take scoped tasks from implementation through testing and release, alongside product, design, QA and analytics. Scopely asks for at least two years of professional software development, good Python, and experience building REST APIs with Django or a similar framework. You should understand data modeling, caching and background job failures such as retries and duplicate processing. DynamoDB, Redis, Docker, AWS and games experience are a plus. This is a full-time hybrid role in Bangalore. The posting does not list pay or say how many office days are expected.",
+      "full_offer_html": "<p>WWE Champions is Scopely's puzzle role-playing game for mobile and PC. This engineer will work in the game's existing Python and Django codebase, building backend features for live events, progression, rewards and social play.</p>\n<p>The work also includes APIs, background jobs, caching, internal tools, automated tests and production fixes. You would take scoped tasks from implementation through testing and release, alongside product, design, QA and analytics.</p>\n<p>Scopely asks for at least two years of professional software development, good Python, and experience building REST APIs with Django or a similar framework. You should understand data modeling, caching and background job failures such as retries and duplicate processing. DynamoDB, Redis, Docker, AWS and games experience are a plus.</p>\n<p>This is a full-time hybrid role in Bangalore. The posting does not list pay or say how many office days are expected.</p>",
+      "apply_url": "https://job-boards.greenhouse.io/scopely/jobs/5501988008?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.scopely.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.scopely.com&size=128",
+      "dedupe_key": "software engineer backend wwe champions|scopely"
+    },
+    {
+      "id": "senior-software-engineer-data-platforms",
+      "title": "Senior Software Engineer - Data Platforms",
+      "company": "Andromeda Robotics",
+      "url": "https://builtwithdjango.com/jobs/2500/senior-software-engineer-data-platforms",
+      "source": "builtwithdjango.com",
+      "location": "Southbank, Melbourne, Australia (on-site)",
+      "date_posted": "2026-12-07T22:31:44.682000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "AWS",
+        "API",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Andromeda Robotics makes Abi, a companion robot used in aged care and healthcare. This engineer will own Grimoire, the internal backend API and datastore that support Abi and the company's apps, and build the data pipelines that feed those apps. You would process conversation transcripts, turn fleet logs from Grafana Loki into usable datasets, and work with robotics engineers to expose new data from the robot. The job also covers AWS infrastructure as code, database migrations, monitoring and ke",
+      "full_offer_text": "Andromeda Robotics makes Abi, a companion robot used in aged care and healthcare. This engineer will own Grimoire, the internal backend API and datastore that support Abi and the company's apps, and build the data pipelines that feed those apps. You would process conversation transcripts, turn fleet logs from Grafana Loki into usable datasets, and work with robotics engineers to expose new data from the robot. The job also covers AWS infrastructure as code, database migrations, monitoring and keeping existing robot and app clients working as the API changes. Andromeda asks for four to six years of building and owning production backend services with Python and Django, including versioned APIs. It also wants strong PostgreSQL and SQL, production ETL experience, and containerized services on AWS with CI/CD. Experience with sensitive health data, robots, Pulumi, React or TypeScript is a bonus. This is a full-time, on-site role in Southbank, Melbourne. Andromeda says it generally does not offer visa sponsorship for this job. The posting does not list pay; the application asks for your salary expectations.",
+      "full_offer_html": "<p>Andromeda Robotics makes Abi, a companion robot used in aged care and healthcare. This engineer will own Grimoire, the internal backend API and datastore that support Abi and the company's apps, and build the data pipelines that feed those apps.</p>\n<p>You would process conversation transcripts, turn fleet logs from Grafana Loki into usable datasets, and work with robotics engineers to expose new data from the robot. The job also covers AWS infrastructure as code, database migrations, monitoring and keeping existing robot and app clients working as the API changes.</p>\n<p>Andromeda asks for four to six years of building and owning production backend services with Python and Django, including versioned APIs. It also wants strong PostgreSQL and SQL, production ETL experience, and containerized services on AWS with CI/CD. Experience with sensitive health data, robots, Pulumi, React or TypeScript is a bonus.</p>\n<p>This is a full-time, on-site role in Southbank, Melbourne. Andromeda says it generally does not offer visa sponsorship for this job. The posting does not list pay; the application asks for your salary expectations.</p>",
+      "apply_url": "https://apply.workable.com/andromeda-robotics/j/3DC4B4D991/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://andromedarobotics.ai",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://andromedarobotics.ai&size=128",
+      "dedupe_key": "senior software engineer data platforms|andromeda robotics"
+    },
+    {
+      "id": "tech-lead",
+      "title": "Tech Lead",
+      "company": "Optimile",
+      "url": "https://builtwithdjango.com/jobs/2501/tech-lead",
+      "source": "builtwithdjango.com",
+      "location": "Ghent, Belgium (hybrid)",
+      "date_posted": "2026-11-24T13:36:08.586000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Optimile builds software for companies that run electric vehicle charging networks and mobility services in Europe. This tech lead will write code in its Python and Django codebase while guiding the technical direction of one squad. An engineering manager handles people development. You would shape solutions with a product owner and designer, guide technical design, review code, mentor engineers and work through technical debt. You would also agree on architecture with the other tech leads and t",
+      "full_offer_text": "Optimile builds software for companies that run electric vehicle charging networks and mobility services in Europe. This tech lead will write code in its Python and Django codebase while guiding the technical direction of one squad. An engineering manager handles people development. You would shape solutions with a product owner and designer, guide technical design, review code, mentor engineers and work through technical debt. You would also agree on architecture with the other tech leads and the lead architect. Optimile asks for a solid background in building and maintaining complex Python and Django applications. It also wants experience with asynchronous messaging such as RabbitMQ, API design, and PostgreSQL schema design, migrations and query performance. Knowledge of the EV charging protocols OCPP or OCPI is a bonus. This is a full-time payroll position in Ghent with hybrid working. The posting does not list pay or say how many office days are expected.",
+      "full_offer_html": "<p>Optimile builds software for companies that run electric vehicle charging networks and mobility services in Europe. This tech lead will write code in its Python and Django codebase while guiding the technical direction of one squad. An engineering manager handles people development.</p>\n<p>You would shape solutions with a product owner and designer, guide technical design, review code, mentor engineers and work through technical debt. You would also agree on architecture with the other tech leads and the lead architect.</p>\n<p>Optimile asks for a solid background in building and maintaining complex Python and Django applications. It also wants experience with asynchronous messaging such as RabbitMQ, API design, and PostgreSQL schema design, migrations and query performance. Knowledge of the EV charging protocols OCPP or OCPI is a bonus.</p>\n<p>This is a full-time payroll position in Ghent with hybrid working. The posting does not list pay or say how many office days are expected.</p>",
+      "apply_url": "https://apply.workable.com/optimile/j/A823016132/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://optimile.eu",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://optimile.eu&size=128",
+      "dedupe_key": "tech lead|optimile"
     }
   ]
 }
