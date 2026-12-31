@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:57:50.793206+00:00",
+  "generated_at": "2026-12-31T13:16:39.950742+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -8,10 +8,10 @@
   "counts": {
     "python_org": 1,
     "djangojobboard": 4,
-    "builtwithdjango": 23,
-    "input_count": 28,
-    "output_count": 28,
-    "duplicates_removed": 0
+    "builtwithdjango": 28,
+    "input_count": 33,
+    "output_count": 32,
+    "duplicates_removed": 1
   },
   "jobs": [
     {
@@ -111,39 +111,30 @@
       "dedupe_key": "staff software engineer|focus"
     },
     {
-      "id": "3tfrf9",
+      "id": "senior-software-engineer",
       "title": "Senior Software Engineer",
       "company": "Focus",
-      "url": "https://djangojobboard.com/6077/senior-software-engineer-focus-consulting-llc/",
-      "source": "djangojobboard.com",
-      "location": "Remote — continental United States",
-      "date_posted": "2026-12-24T08:10:39+00:00",
-      "salary": null,
+      "url": "https://builtwithdjango.com/jobs/2502/senior-software-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Remote · Continental United States",
+      "date_posted": "2026-12-17T20:15:01.475000+00:00",
+      "salary": "$135,000 - $170,000",
       "employment_type": "full-time",
       "skills": [
-        "Python",
         "Django",
-        "Flask",
-        "PostgreSQL",
-        "REST APIs",
-        "HTMX",
-        "Alpine.js",
+        "Python",
         "AWS",
         "Kubernetes",
-        "Terraform",
-        "ArgoCD",
-        "GitLab",
-        "CI/CD",
-        "AWS GovCloud",
-        "FedRAMP"
+        "API",
+        "SQL"
       ],
       "categories": [
         "Django Job Board"
       ],
-      "summary": "Focus is seeking a Senior Software Engineer to help a federal agency replace a decades-old distributed system with a modern centralized platform for adjudicating tens of millions of travel applications annually. The engineer will design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, model and migrate complex data in PostgreSQL, and define documented, versioned API contracts for front-end products and partner teams. The role also contributes to int",
-      "full_offer_text": "Focus is seeking a Senior Software Engineer to help a federal agency replace a decades-old distributed system with a modern centralized platform for adjudicating tens of millions of travel applications annually. The engineer will design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, model and migrate complex data in PostgreSQL, and define documented, versioned API contracts for front-end products and partner teams. The role also contributes to internal interfaces built with HTMX, Alpine.js, and the U.S. Web Design System, with attention to accessibility and usability. Responsibilities span automated testing, CI/CD, containerized deployment to AWS Kubernetes using GitLab and ArgoCD, Terraform-managed infrastructure, security and compliance controls, distributed-system troubleshooting, code reviews, mentorship, and technical liaison work with clients and vendor teams. Qualifications include 5+ years building Python back-end applications and APIs, strong relational database and SQL migration experience, experience with external integrations, CI/CD, containers, AWS, Kubernetes, Terraform, agile delivery, client communication, and distributed application diagnosis. Federal digital service or civic tech experience and familiarity with AWS GovCloud, FedRAMP, and observability tools are preferred. Candidates must be authorized to work in the United States without current or future visa sponsorship and may need to satisfy government background-check or security-clearance requirements.",
-      "full_offer_html": "<p>Focus is seeking a Senior Software Engineer to help a federal agency replace a decades-old distributed system with a modern centralized platform for adjudicating tens of millions of travel applications annually. The engineer will design, build, and maintain scalable Python back-end services and RESTful APIs using Django and Flask, model and migrate complex data in PostgreSQL, and define documented, versioned API contracts for front-end products and partner teams. The role also contributes to internal interfaces built with HTMX, Alpine.js, and the U.S. Web Design System, with attention to accessibility and usability. Responsibilities span automated testing, CI/CD, containerized deployment to AWS Kubernetes using GitLab and ArgoCD, Terraform-managed infrastructure, security and compliance controls, distributed-system troubleshooting, code reviews, mentorship, and technical liaison work with clients and vendor teams. Qualifications include 5+ years building Python back-end applications and APIs, strong relational database and SQL migration experience, experience with external integrations, CI/CD, containers, AWS, Kubernetes, Terraform, agile delivery, client communication, and distributed application diagnosis. Federal digital service or civic tech experience and familiarity with AWS GovCloud, FedRAMP, and observability tools are preferred. Candidates must be authorized to work in the United States without current or future visa sponsorship and may need to satisfy government background-check or security-clearance requirements.</p>",
-      "apply_url": "https://jobicy.com/jobs/171087-senior-software-engineer-42",
+      "summary": "Focus is a digital services firm that works for US state and federal agencies. This engineer will help one federal agency replace a decades-old distributed system with a central platform for reviewing tens of millions of travel applications a year. You would build the platform's Python APIs with Django and Flask on Postgres, move data from the old system, and define versioned API contracts for the teams that connect to it. The job also includes internal screens in HTMX and Alpine.js, automated t",
+      "full_offer_text": "Focus is a digital services firm that works for US state and federal agencies. This engineer will help one federal agency replace a decades-old distributed system with a central platform for reviewing tens of millions of travel applications a year. You would build the platform's Python APIs with Django and Flask on Postgres, move data from the old system, and define versioned API contracts for the teams that connect to it. The job also includes internal screens in HTMX and Alpine.js, automated tests, code review, and releases to Kubernetes on AWS with GitLab, ArgoCD and Terraform. Focus asks for at least five years of building back-end applications and APIs in Python, strong relational database and SQL migration experience, and practical work with CI/CD, containers, AWS, Kubernetes and infrastructure as code. The posting also lists earlier work on federal digital service or civic tech projects. This is a full-time remote role for people based in the continental United States, with possible travel once or twice a year. You need US work authorization without visa sponsorship, and may need a background check or security clearance. The application also asks whether you have lived in the US for at least three of the past five years. Base salary is $135,000 to $170,000 a year, plus a bonus of up to $20,000.",
+      "full_offer_html": "<p>Focus is a digital services firm that works for US state and federal agencies. This engineer will help one federal agency replace a decades-old distributed system with a central platform for reviewing tens of millions of travel applications a year.</p>\n<p>You would build the platform's Python APIs with Django and Flask on Postgres, move data from the old system, and define versioned API contracts for the teams that connect to it. The job also includes internal screens in HTMX and Alpine.js, automated tests, code review, and releases to Kubernetes on AWS with GitLab, ArgoCD and Terraform.</p>\n<p>Focus asks for at least five years of building back-end applications and APIs in Python, strong relational database and SQL migration experience, and practical work with CI/CD, containers, AWS, Kubernetes and infrastructure as code. The posting also lists earlier work on federal digital service or civic tech projects.</p>\n<p>This is a full-time remote role for people based in the continental United States, with possible travel once or twice a year. You need US work authorization without visa sponsorship, and may need a background check or security clearance. The application also asks whether you have lived in the US for at least three of the past five years. Base salary is $135,000 to $170,000 a year, plus a bonus of up to $20,000.</p>",
+      "apply_url": "https://jobs.ashbyhq.com/focus/bf1d79db-4ecb-42a5-9ab6-ec361596501d?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
       "company_url": "https://focusconsulting.io",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://focusconsulting.io&size=128",
       "dedupe_key": "senior software engineer|focus"
@@ -830,6 +821,123 @@
       "company_url": "https://optimile.eu",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://optimile.eu&size=128",
       "dedupe_key": "tech lead|optimile"
+    },
+    {
+      "id": "senior-backend-engineer-python-django",
+      "title": "Senior Backend Engineer, Python & Django",
+      "company": null,
+      "url": "https://builtwithdjango.com/jobs/2503/senior-backend-engineer-python-django",
+      "source": "builtwithdjango.com",
+      "location": "Remote · Latin America",
+      "date_posted": null,
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "AWS",
+        "API",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Launch Potato runs consumer websites including FinanceBuzz, All About Cookies and OnlyInYourState. This engineer will join a small backend team that reports to the CTO, building features, third-party integrations, and the pipelines that bring in and deliver content. You would plan and design large features, then run what you ship: monitoring, alerts, Terraform and CI/CD on AWS. There is no QA team before production, and part of the work is in a legacy monolith with thin test coverage. The team b",
+      "full_offer_text": "Launch Potato runs consumer websites including FinanceBuzz, All About Cookies and OnlyInYourState. This engineer will join a small backend team that reports to the CTO, building features, third-party integrations, and the pipelines that bring in and deliver content. You would plan and design large features, then run what you ship: monitoring, alerts, Terraform and CI/CD on AWS. There is no QA team before production, and part of the work is in a legacy monolith with thin test coverage. The team builds with Claude Code and expects you to use it every day. You need at least three years of production Python backend work and deep Django experience, including data models and the ORM. Launch Potato also asks for AWS, strong SQL, ownership of a system or major subsystem, clear written English, and experience working with a US-based team. FastAPI, Terraform, CircleCI and React are among the extras. This is a full-time remote role for people in Latin America. The posting does not list pay; the application asks for your desired annual base salary in US dollars.",
+      "full_offer_html": "<p>Launch Potato runs consumer websites including FinanceBuzz, All About Cookies and OnlyInYourState. This engineer will join a small backend team that reports to the CTO, building features, third-party integrations, and the pipelines that bring in and deliver content.</p>\n<p>You would plan and design large features, then run what you ship: monitoring, alerts, Terraform and CI/CD on AWS. There is no QA team before production, and part of the work is in a legacy monolith with thin test coverage. The team builds with Claude Code and expects you to use it every day.</p>\n<p>You need at least three years of production Python backend work and deep Django experience, including data models and the ORM. Launch Potato also asks for AWS, strong SQL, ownership of a system or major subsystem, clear written English, and experience working with a US-based team. FastAPI, Terraform, CircleCI and React are among the extras.</p>\n<p>This is a full-time remote role for people in Latin America. The posting does not list pay; the application asks for your desired annual base salary in US dollars.</p>",
+      "apply_url": "https://job-boards.greenhouse.io/launchpotato/jobs/6285064004?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://job-boards.greenhouse.io",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://job-boards.greenhouse.io&size=128",
+      "dedupe_key": "senior backend engineer|"
+    },
+    {
+      "id": "backend-software-engineer-integrations",
+      "title": "Backend Software Engineer, Integrations",
+      "company": "Chooch",
+      "url": "https://builtwithdjango.com/jobs/2504/backend-software-engineer-integrations",
+      "source": "builtwithdjango.com",
+      "location": "San Mateo, California, United States (hybrid)",
+      "date_posted": "2026-12-17T18:58:07.654000+00:00",
+      "salary": "$120,000",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "REST",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Chooch uses computer vision to help hospital supply teams track stock and spot what needs reordering. This engineer will build the backend services that connect its inventory products to customers' ERP, inventory and purchase-order systems. You would design and maintain production services in Python, Django and Django REST Framework, along with PostgreSQL schemas, migrations and queries. Much of the work is making integrations dependable: retries, duplicate protection, reconciliation and error h",
+      "full_offer_text": "Chooch uses computer vision to help hospital supply teams track stock and spot what needs reordering. This engineer will build the backend services that connect its inventory products to customers' ERP, inventory and purchase-order systems. You would design and maintain production services in Python, Django and Django REST Framework, along with PostgreSQL schemas, migrations and queries. Much of the work is making integrations dependable: retries, duplicate protection, reconciliation and error handling, so a repeated event does not create a second transaction. You would also work on service authentication, single sign-on, tests and monitoring. Chooch asks for professional experience running backend web applications and APIs, strong Python, and Django or a comparable framework. You also need solid REST API design, PostgreSQL and SQL, and experience with asynchronous processing and production debugging. Celery, Redis, Azure Event Hubs, ERP integrations and healthcare data are a plus. This is a full-time hybrid role in San Mateo, California. The posting does not say how many office days are expected. Its text does not mention pay, but the job data attached to the page gives a base salary of $120,000 to $150,000 a year.",
+      "full_offer_html": "<p>Chooch uses computer vision to help hospital supply teams track stock and spot what needs reordering. This engineer will build the backend services that connect its inventory products to customers' ERP, inventory and purchase-order systems.</p>\n<p>You would design and maintain production services in Python, Django and Django REST Framework, along with PostgreSQL schemas, migrations and queries. Much of the work is making integrations dependable: retries, duplicate protection, reconciliation and error handling, so a repeated event does not create a second transaction. You would also work on service authentication, single sign-on, tests and monitoring.</p>\n<p>Chooch asks for professional experience running backend web applications and APIs, strong Python, and Django or a comparable framework. You also need solid REST API design, PostgreSQL and SQL, and experience with asynchronous processing and production debugging. Celery, Redis, Azure Event Hubs, ERP integrations and healthcare data are a plus.</p>\n<p>This is a full-time hybrid role in San Mateo, California. The posting does not say how many office days are expected. Its text does not mention pay, but the job data attached to the page gives a base salary of $120,000 to $150,000 a year.</p>",
+      "apply_url": "https://apply.workable.com/chooch/j/689A5DA113/?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.chooch.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chooch.com&size=128",
+      "dedupe_key": "backend software engineer|chooch"
+    },
+    {
+      "id": "senior-technology-engineer",
+      "title": "Senior Technology Engineer",
+      "company": "Verint",
+      "url": "https://builtwithdjango.com/jobs/2505/senior-technology-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Remote · North Macedonia",
+      "date_posted": "2026-11-24T15:28:45.114000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "REST",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Verint makes customer service automation software. This engineer will work inside its global tax team, designing and building the company's tax data platform in Python and Django: the shared data model, the calculation engines and the internal web applications. You would connect the platform to ERP, payroll and other source systems through REST APIs and data pipelines, with reconciliations and an audit trail. You would also turn tax rules into tested code with the tax specialists, build dashboar",
+      "full_offer_text": "Verint makes customer service automation software. This engineer will work inside its global tax team, designing and building the company's tax data platform in Python and Django: the shared data model, the calculation engines and the internal web applications. You would connect the platform to ERP, payroll and other source systems through REST APIs and data pipelines, with reconciliations and an audit trail. You would also turn tax rules into tested code with the tax specialists, build dashboards in HTML, CSS and JavaScript, and maintain the access controls, logging and CI/CD that audits depend on. Verint asks for commercial Django experience, strong Python, and solid PostgreSQL, REST API and front-end skills. You should be comfortable with Git, automated testing and CI/CD, and fluent in English. A background in accounting, finance or tax is a plus, as is experience with Azure, Odoo or ERP systems. This is a full-time remote role based in North Macedonia. The posting does not list pay. The application asks whether you need employer sponsorship.",
+      "full_offer_html": "<p>Verint makes customer service automation software. This engineer will work inside its global tax team, designing and building the company's tax data platform in Python and Django: the shared data model, the calculation engines and the internal web applications.</p>\n<p>You would connect the platform to ERP, payroll and other source systems through REST APIs and data pipelines, with reconciliations and an audit trail. You would also turn tax rules into tested code with the tax specialists, build dashboards in HTML, CSS and JavaScript, and maintain the access controls, logging and CI/CD that audits depend on.</p>\n<p>Verint asks for commercial Django experience, strong Python, and solid PostgreSQL, REST API and front-end skills. You should be comfortable with Git, automated testing and CI/CD, and fluent in English. A background in accounting, finance or tax is a plus, as is experience with Azure, Odoo or ERP systems.</p>\n<p>This is a full-time remote role based in North Macedonia. The posting does not list pay. The application asks whether you need employer sponsorship.</p>",
+      "apply_url": "https://jobs.ashbyhq.com/verint/a13dbe61-224b-4ade-90f0-86b0134c2c63?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.verint.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.verint.com&size=128",
+      "dedupe_key": "senior technology engineer|verint"
+    },
+    {
+      "id": "senior-product-engineer",
+      "title": "Senior Product Engineer",
+      "company": "Big Health",
+      "url": "https://builtwithdjango.com/jobs/2506/senior-product-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Remote · United States",
+      "date_posted": "2026-11-11T16:17:04.400000+00:00",
+      "salary": "$140,000",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "REST",
+        "API",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Big Health makes digital treatments for insomnia, anxiety and depression, including SleepioRx and DaylightRx. This engineer will lead the design and delivery of features across the whole stack, from the screens patients use to internal tools and clinical data pipelines. The work spans Python, Django and GraphQL on the backend, and React, React Native and Next.js on the frontend. You would write design documents, mentor junior engineers, watch reliability in Datadog, Sentry and PostHog, and lead ",
+      "full_offer_text": "Big Health makes digital treatments for insomnia, anxiety and depression, including SleepioRx and DaylightRx. This engineer will lead the design and delivery of features across the whole stack, from the screens patients use to internal tools and clinical data pipelines. The work spans Python, Django and GraphQL on the backend, and React, React Native and Next.js on the frontend. You would write design documents, mentor junior engineers, watch reliability in Datadog, Sentry and PostHog, and lead the response when a production problem affects patients. Big Health asks for three to six years of professional software engineering, strong Python and TypeScript, and production experience with React and Django or equivalent frameworks. You should also know REST and GraphQL API design, PostgreSQL data modeling and the basics of distributed systems. Experience with health apps or regulated software is preferred. This is a full-time remote role open anywhere in the United States. The posting gives total compensation of $140,000 to $185,000 a year. That range may include base salary, bonus or variable pay, equity and benefits, so it is not a base salary figure.",
+      "full_offer_html": "<p>Big Health makes digital treatments for insomnia, anxiety and depression, including SleepioRx and DaylightRx. This engineer will lead the design and delivery of features across the whole stack, from the screens patients use to internal tools and clinical data pipelines.</p>\n<p>The work spans Python, Django and GraphQL on the backend, and React, React Native and Next.js on the frontend. You would write design documents, mentor junior engineers, watch reliability in Datadog, Sentry and PostHog, and lead the response when a production problem affects patients.</p>\n<p>Big Health asks for three to six years of professional software engineering, strong Python and TypeScript, and production experience with React and Django or equivalent frameworks. You should also know REST and GraphQL API design, PostgreSQL data modeling and the basics of distributed systems. Experience with health apps or regulated software is preferred.</p>\n<p>This is a full-time remote role open anywhere in the United States. The posting gives total compensation of $140,000 to $185,000 a year. That range may include base salary, bonus or variable pay, equity and benefits, so it is not a base salary figure.</p>",
+      "apply_url": "https://jobs.lever.co/bighealth/ac164381-e96f-40f4-bdb6-15e288939ca8?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.bighealth.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bighealth.com&size=128",
+      "dedupe_key": "senior product engineer|big health"
     }
   ]
 }
