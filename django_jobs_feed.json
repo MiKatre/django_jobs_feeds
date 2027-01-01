@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:16:39.950742+00:00",
+  "generated_at": "2027-01-01T13:48:24.247690+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -8,9 +8,9 @@
   "counts": {
     "python_org": 1,
     "djangojobboard": 4,
-    "builtwithdjango": 28,
-    "input_count": 33,
-    "output_count": 32,
+    "builtwithdjango": 32,
+    "input_count": 37,
+    "output_count": 36,
     "duplicates_removed": 1
   },
   "jobs": [
@@ -938,6 +938,121 @@
       "company_url": "https://www.bighealth.com",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bighealth.com&size=128",
       "dedupe_key": "senior product engineer|big health"
+    },
+    {
+      "id": "platform-engineering-manager",
+      "title": "Platform Engineering Manager",
+      "company": "Homeaglow",
+      "url": "https://builtwithdjango.com/jobs/2507/platform-engineering-manager",
+      "source": "builtwithdjango.com",
+      "location": "Remote · United States",
+      "date_posted": "2026-12-02T00:00:00+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Homeaglow runs a marketplace that connects households with independent cleaners. This manager will lead the four or five engineers behind its core services: matching, scheduling, payments, communications and infrastructure. They all sit in a Django monolith that handles thousands of cleaning jobs a day. About 60% of the job is hands-on. You would build and maintain backend systems in Python and Django, and work on their reliability, security and performance. The other 40% is management: one-to-o",
+      "full_offer_text": "Homeaglow runs a marketplace that connects households with independent cleaners. This manager will lead the four or five engineers behind its core services: matching, scheduling, payments, communications and infrastructure. They all sit in a Django monolith that handles thousands of cleaning jobs a day. About 60% of the job is hands-on. You would build and maintain backend systems in Python and Django, and work on their reliability, security and performance. The other 40% is management: one-to-ones, feedback, career development, light planning, and technical direction for the platform team. The role reports to the VP of Engineering. Homeaglow asks for production Python experience with Django and PostgreSQL, familiarity with CI/CD and containers, and experience managing a small team while still writing code. This is a full-time, fully remote role in the United States. You need to live in a market where Homeaglow operates, because managers are expected to use the product. The posting does not list pay; it says compensation ranges are available on request, and the application asks for your desired pay.",
+      "full_offer_html": "<p>Homeaglow runs a marketplace that connects households with independent cleaners. This manager will lead the four or five engineers behind its core services: matching, scheduling, payments, communications and infrastructure. They all sit in a Django monolith that handles thousands of cleaning jobs a day.</p>\n<p>About 60% of the job is hands-on. You would build and maintain backend systems in Python and Django, and work on their reliability, security and performance. The other 40% is management: one-to-ones, feedback, career development, light planning, and technical direction for the platform team. The role reports to the VP of Engineering.</p>\n<p>Homeaglow asks for production Python experience with Django and PostgreSQL, familiarity with CI/CD and containers, and experience managing a small team while still writing code.</p>\n<p>This is a full-time, fully remote role in the United States. You need to live in a market where Homeaglow operates, because managers are expected to use the product. The posting does not list pay; it says compensation ranges are available on request, and the application asks for your desired pay.</p>",
+      "apply_url": "https://homeaglow.bamboohr.com/careers/42?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.homeaglow.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.homeaglow.com&size=128",
+      "dedupe_key": "platform engineering manager|homeaglow"
+    },
+    {
+      "id": "senior-python-cloud-infrastructure-ai-engineer",
+      "title": "Senior Python, Cloud Infrastructure & AI Engineer",
+      "company": "Everbridge",
+      "url": "https://builtwithdjango.com/jobs/2508/senior-python-cloud-infrastructure-ai-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Remote · India",
+      "date_posted": "2026-12-22T10:09:12.892000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "AWS",
+        "Docker",
+        "REST",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Everbridge makes software that organizations use to warn people and respond during emergencies and other critical events. This engineer will own Python applications from the code through to production, including the servers and release pipelines they run on. You would develop and maintain applications in Python, Django and Django REST Framework, and build APIs, background workers, integrations and AWS Lambda functions. Some of the code is legacy Python. The infrastructure side covers Linux serve",
+      "full_offer_text": "Everbridge makes software that organizations use to warn people and respond during emergencies and other critical events. This engineer will own Python applications from the code through to production, including the servers and release pipelines they run on. You would develop and maintain applications in Python, Django and Django REST Framework, and build APIs, background workers, integrations and AWS Lambda functions. Some of the code is legacy Python. The infrastructure side covers Linux servers, SaltStack, Packer, Docker and Jenkins, along with canary deployments, rollbacks and production support. The team uses AI tools for coding and troubleshooting, with human review and security checks. Everbridge asks for at least seven years of software engineering and strong Python, Django and Django REST Framework skills. You also need hands-on AWS and Linux experience, CI/CD with Jenkins and Docker, SaltStack or a similar tool, and knowledge of MySQL or RDS, queues and application security. Experience moving code from Python 2 to 3 is a plus. This is a full-time remote role in India. The posting does not list pay; the application asks for your current and expected salary.",
+      "full_offer_html": "<p>Everbridge makes software that organizations use to warn people and respond during emergencies and other critical events. This engineer will own Python applications from the code through to production, including the servers and release pipelines they run on.</p>\n<p>You would develop and maintain applications in Python, Django and Django REST Framework, and build APIs, background workers, integrations and AWS Lambda functions. Some of the code is legacy Python. The infrastructure side covers Linux servers, SaltStack, Packer, Docker and Jenkins, along with canary deployments, rollbacks and production support. The team uses AI tools for coding and troubleshooting, with human review and security checks.</p>\n<p>Everbridge asks for at least seven years of software engineering and strong Python, Django and Django REST Framework skills. You also need hands-on AWS and Linux experience, CI/CD with Jenkins and Docker, SaltStack or a similar tool, and knowledge of MySQL or RDS, queues and application security. Experience moving code from Python 2 to 3 is a plus.</p>\n<p>This is a full-time remote role in India. The posting does not list pay; the application asks for your current and expected salary.</p>",
+      "apply_url": "https://jobs.lever.co/everbridge/56bc0ff6-2010-478a-9cab-18e1181e1ecb?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.everbridge.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.everbridge.com&size=128",
+      "dedupe_key": "senior python|everbridge"
+    },
+    {
+      "id": "senior-platform-engineer",
+      "title": "Senior Platform Engineer",
+      "company": "AttackIQ",
+      "url": "https://builtwithdjango.com/jobs/2509/senior-platform-engineer",
+      "source": "builtwithdjango.com",
+      "location": "Remote · United States",
+      "date_posted": "2026-12-01T00:00:00+00:00",
+      "salary": "$160,000",
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "AWS",
+        "Kubernetes",
+        "Docker",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "AttackIQ sells software that tests security defenses by simulating attacks. This engineer will own how the platform is built, deployed and supported for US government and defense customers, including appliances that run on networks with no internet connection. Much of the work is infrastructure: installers, offline updates, Kubernetes, AWS GovCloud, security hardening and incident response. You would also develop backend features and fixes in Python, with Django and Celery, and in Go. That cover",
+      "full_offer_text": "AttackIQ sells software that tests security defenses by simulating attacks. This engineer will own how the platform is built, deployed and supported for US government and defense customers, including appliances that run on networks with no internet connection. Much of the work is infrastructure: installers, offline updates, Kubernetes, AWS GovCloud, security hardening and incident response. You would also develop backend features and fixes in Python, with Django and Celery, and in Go. That covers APIs, background jobs, database migrations and data pipelines on PostgreSQL, Elasticsearch, Kafka and Redis. AttackIQ asks for at least five years in platform, DevOps, reliability or backend engineering, production experience with Linux, Docker, Kubernetes and AWS, and professional coding in Python or Go. You need to know US federal security requirements such as DISA STIGs or FedRAMP. Production experience with Django and Celery is preferred, not required. This is a full-time remote role in the United States, open only to US citizens with an active government security clearance. The posting's text does not mention pay, but the job data attached to the page gives a base salary of $160,000 to $180,000 a year.",
+      "full_offer_html": "<p>AttackIQ sells software that tests security defenses by simulating attacks. This engineer will own how the platform is built, deployed and supported for US government and defense customers, including appliances that run on networks with no internet connection.</p>\n<p>Much of the work is infrastructure: installers, offline updates, Kubernetes, AWS GovCloud, security hardening and incident response. You would also develop backend features and fixes in Python, with Django and Celery, and in Go. That covers APIs, background jobs, database migrations and data pipelines on PostgreSQL, Elasticsearch, Kafka and Redis.</p>\n<p>AttackIQ asks for at least five years in platform, DevOps, reliability or backend engineering, production experience with Linux, Docker, Kubernetes and AWS, and professional coding in Python or Go. You need to know US federal security requirements such as DISA STIGs or FedRAMP. Production experience with Django and Celery is preferred, not required.</p>\n<p>This is a full-time remote role in the United States, open only to US citizens with an active government security clearance. The posting's text does not mention pay, but the job data attached to the page gives a base salary of $160,000 to $180,000 a year.</p>",
+      "apply_url": "https://attackiq.applytojob.com/apply/qhErgdZWeb/Senior-Platform-Engineer?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://www.attackiq.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.attackiq.com&size=128",
+      "dedupe_key": "senior platform engineer|attackiq"
+    },
+    {
+      "id": "lead-back-end-engineer-python",
+      "title": "Lead Back-End Engineer (Python)",
+      "company": "Newfire Global Partners",
+      "url": "https://builtwithdjango.com/jobs/2510/lead-back-end-engineer-python",
+      "source": "builtwithdjango.com",
+      "location": "Remote · Croatia",
+      "date_posted": "2026-12-23T15:09:54+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Newfire Global Partners is a software company that provides engineering teams to healthcare and technology clients. This lead will join the back-end team it runs for Vida, a US virtual care provider for obesity and related conditions, and work inside Vida's engineering organization. You would set the technical direction for Python services on Google Cloud, write specifications and review other engineers' work. Projects include a service that takes in partner files, billing and insurance claims, ",
+      "full_offer_text": "Newfire Global Partners is a software company that provides engineering teams to healthcare and technology clients. This lead will join the back-end team it runs for Vida, a US virtual care provider for obesity and related conditions, and work inside Vida's engineering organization. You would set the technical direction for Python services on Google Cloud, write specifications and review other engineers' work. Projects include a service that takes in partner files, billing and insurance claims, partner integrations and the core product back end. Much of it is event-driven, so safe retries and duplicate handling matter. Newfire asks for at least seven years of back-end development, including five with Python in production. It wants strong production experience with Django, plus FastAPI or a similar framework. You also need technical lead experience, Google Cloud or an equivalent, Terraform, SQL, and Polars or Pandas. Healthcare billing and dbt experience also help. This is a full-time, fully remote role in Croatia, and you need legal authorization to work in your country of residence. The posting does not list pay; the application asks for your expected monthly compensation in US dollars.",
+      "full_offer_html": "<p>Newfire Global Partners is a software company that provides engineering teams to healthcare and technology clients. This lead will join the back-end team it runs for Vida, a US virtual care provider for obesity and related conditions, and work inside Vida's engineering organization.</p>\n<p>You would set the technical direction for Python services on Google Cloud, write specifications and review other engineers' work. Projects include a service that takes in partner files, billing and insurance claims, partner integrations and the core product back end. Much of it is event-driven, so safe retries and duplicate handling matter.</p>\n<p>Newfire asks for at least seven years of back-end development, including five with Python in production. It wants strong production experience with Django, plus FastAPI or a similar framework. You also need technical lead experience, Google Cloud or an equivalent, Terraform, SQL, and Polars or Pandas. Healthcare billing and dbt experience also help.</p>\n<p>This is a full-time, fully remote role in Croatia, and you need legal authorization to work in your country of residence. The posting does not list pay; the application asks for your expected monthly compensation in US dollars.</p>",
+      "apply_url": "https://newfireglobal.pinpointhq.com/en/postings/6d84ec27-0b05-4158-a123-fba0c652dde8?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://newfireglobal.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://newfireglobal.com&size=128",
+      "dedupe_key": "lead back end engineer python|newfire global partners"
     }
   ]
 }
