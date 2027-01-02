@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:48:24.247690+00:00",
+  "generated_at": "2027-01-02T12:25:45.247296+00:00",
   "sources": [
     "https://www.python.org/jobs/feed/rss/",
     "https://djangojobboard.com/feed/rss/",
@@ -8,9 +8,9 @@
   "counts": {
     "python_org": 1,
     "djangojobboard": 4,
-    "builtwithdjango": 32,
-    "input_count": 37,
-    "output_count": 36,
+    "builtwithdjango": 35,
+    "input_count": 40,
+    "output_count": 39,
     "duplicates_removed": 1
   },
   "jobs": [
@@ -1053,6 +1053,91 @@
       "company_url": "https://newfireglobal.com",
       "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://newfireglobal.com&size=128",
       "dedupe_key": "lead back end engineer python|newfire global partners"
+    },
+    {
+      "id": "fullstack-oder-backend-entwicklerin-mwd",
+      "title": "Fullstack oder Backend Entwickler:in (m/w/d)",
+      "company": "Rausgegangen",
+      "url": "https://builtwithdjango.com/jobs/2511/fullstack-oder-backend-entwicklerin-mwd",
+      "source": "builtwithdjango.com",
+      "location": "Cologne, Germany, or remote",
+      "date_posted": "2026-12-23T12:15:10+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "SQL",
+        "React"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "Rausgegangen runs a German event platform where people find things to do in their city and organizers sell tickets. This developer, full-stack or backend, will join the tech team and work mainly on the ticketing system. The product is built with Django and Python, PostgreSQL, React, React Native and Tailwind CSS. You would develop features, take part in code reviews, support junior developers and take on some project management in the group the company calls its Revenue Crew. The team uses AI co",
+      "full_offer_text": "Rausgegangen runs a German event platform where people find things to do in their city and organizers sell tickets. This developer, full-stack or backend, will join the tech team and work mainly on the ticketing system. The product is built with Django and Python, PostgreSQL, React, React Native and Tailwind CSS. You would develop features, take part in code reviews, support junior developers and take on some project management in the group the company calls its Revenue Crew. The team uses AI coding tools such as Claude Code and Codex, and expects you to check what they produce. Rausgegangen asks for several years of development experience with Django and Python, confident use of Git, and good German and English, including on technical topics. React or React Native experience is a plus. This is a full-time, permanent role. You can work in Cologne, remotely or in a mix of the two; the posting does not say which countries remote staff can live in. It does not list pay, and the application asks for your expected gross yearly salary. The posting and the form are in German.",
+      "full_offer_html": "<p>Rausgegangen runs a German event platform where people find things to do in their city and organizers sell tickets. This developer, full-stack or backend, will join the tech team and work mainly on the ticketing system.</p>\n<p>The product is built with Django and Python, PostgreSQL, React, React Native and Tailwind CSS. You would develop features, take part in code reviews, support junior developers and take on some project management in the group the company calls its Revenue Crew. The team uses AI coding tools such as Claude Code and Codex, and expects you to check what they produce.</p>\n<p>Rausgegangen asks for several years of development experience with Django and Python, confident use of Git, and good German and English, including on technical topics. React or React Native experience is a plus.</p>\n<p>This is a full-time, permanent role. You can work in Cologne, remotely or in a mix of the two; the posting does not say which countries remote staff can live in. It does not list pay, and the application asks for your expected gross yearly salary. The posting and the form are in German.</p>",
+      "apply_url": "https://rausgegangen.jobs.personio.com/job/2949255?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://rausgegangen.de",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rausgegangen.de&size=128",
+      "dedupe_key": "fullstack oder backend entwickler in m w d|rausgegangen"
+    },
+    {
+      "id": "senior-software-engineer-iot",
+      "title": "Senior Software Engineer - IoT",
+      "company": "tonies",
+      "url": "https://builtwithdjango.com/jobs/2512/senior-software-engineer-iot",
+      "source": "builtwithdjango.com",
+      "location": "Remote · United Kingdom",
+      "date_posted": "2026-12-01T16:18:29.739000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "REST",
+        "API",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "tonies makes the Toniebox, a screen-free audio player for children. This engineer will build and run the cloud services that connect millions of the devices, and the tools parents use to set them up in the app. The backend platform is written in Django and offers REST and GraphQL APIs. Next to it sits a messaging system that handles diagnostic data from Tonieboxes around the world. You would work with a product manager and a designer, own features from app setup to the backend, and help keep the",
+      "full_offer_text": "tonies makes the Toniebox, a screen-free audio player for children. This engineer will build and run the cloud services that connect millions of the devices, and the tools parents use to set them up in the app. The backend platform is written in Django and offers REST and GraphQL APIs. Next to it sits a messaging system that handles diagnostic data from Tonieboxes around the world. You would work with a product manager and a designer, own features from app setup to the backend, and help keep the services available around the clock. The requirements call Django experience essential, although the posting also says deep experience with a comparable framework such as Flask or FastAPI can work. You need to have run a Python backend in production at large scale and to have worked hands-on with connected devices, for example MQTT messaging, provisioning or over-the-air updates. tonies also asks for a second programming language, PostgreSQL or similar, automated testing and CI/CD. This is a full-time remote role, and you must already be based in the United Kingdom. The posting also lists London as a location. It does not state pay; the application asks for your expected salary.",
+      "full_offer_html": "<p>tonies makes the Toniebox, a screen-free audio player for children. This engineer will build and run the cloud services that connect millions of the devices, and the tools parents use to set them up in the app.</p>\n<p>The backend platform is written in Django and offers REST and GraphQL APIs. Next to it sits a messaging system that handles diagnostic data from Tonieboxes around the world. You would work with a product manager and a designer, own features from app setup to the backend, and help keep the services available around the clock.</p>\n<p>The requirements call Django experience essential, although the posting also says deep experience with a comparable framework such as Flask or FastAPI can work. You need to have run a Python backend in production at large scale and to have worked hands-on with connected devices, for example MQTT messaging, provisioning or over-the-air updates. tonies also asks for a second programming language, PostgreSQL or similar, automated testing and CI/CD.</p>\n<p>This is a full-time remote role, and you must already be based in the United Kingdom. The posting also lists London as a location. It does not state pay; the application asks for your expected salary.</p>",
+      "apply_url": "https://jobs.ashbyhq.com/tonies/1fe28d7b-3d9c-4b9f-964a-ad53a5632dbc?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://tonies.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tonies.com&size=128",
+      "dedupe_key": "senior software engineer iot|tonies"
+    },
+    {
+      "id": "software-engineer-production-systems",
+      "title": "Software Engineer - Production Systems",
+      "company": "tonies",
+      "url": "https://builtwithdjango.com/jobs/2513/software-engineer-production-systems",
+      "source": "builtwithdjango.com",
+      "location": "Remote · Germany",
+      "date_posted": "2026-12-02T16:49:29.812000+00:00",
+      "salary": null,
+      "employment_type": "full-time",
+      "skills": [
+        "Django",
+        "Python",
+        "Postgresql",
+        "AWS",
+        "SQL"
+      ],
+      "categories": [
+        "Django Job Board"
+      ],
+      "summary": "tonies makes the Toniebox, a screen-free audio player for children. This engineer will build and maintain the software that factories and suppliers use to manufacture its products. You would develop database features, user interfaces and integrations that link the production systems with factory equipment, data platforms and other company software. The job also covers monitoring, code reviews, and support when a new production line or system goes live. tonies asks for at least five years of soft",
+      "full_offer_text": "tonies makes the Toniebox, a screen-free audio player for children. This engineer will build and maintain the software that factories and suppliers use to manufacture its products. You would develop database features, user interfaces and integrations that link the production systems with factory equipment, data platforms and other company software. The job also covers monitoring, code reviews, and support when a new production line or system goes live. tonies asks for at least five years of software development with a focus on Python and Django. Its skills list is softer and calls Django a strong plus. PostgreSQL is required, along with experience of large applications, data pipelines, GitLab CI/CD and embedded systems that communicate over serial interfaces. AWS knowledge is a plus. This is a full-time remote role in Germany. The posting does not list pay; the application asks for your expected annual salary and requires a cover letter.",
+      "full_offer_html": "<p>tonies makes the Toniebox, a screen-free audio player for children. This engineer will build and maintain the software that factories and suppliers use to manufacture its products.</p>\n<p>You would develop database features, user interfaces and integrations that link the production systems with factory equipment, data platforms and other company software. The job also covers monitoring, code reviews, and support when a new production line or system goes live.</p>\n<p>tonies asks for at least five years of software development with a focus on Python and Django. Its skills list is softer and calls Django a strong plus. PostgreSQL is required, along with experience of large applications, data pipelines, GitLab CI/CD and embedded systems that communicate over serial interfaces. AWS knowledge is a plus.</p>\n<p>This is a full-time remote role in Germany. The posting does not list pay; the application asks for your expected annual salary and requires a cover letter.</p>",
+      "apply_url": "https://jobs.ashbyhq.com/tonies/ce491e8d-3c6e-4084-a8d2-63d9b98158f3?utm_source=builtwithdjango.com&ref=builtwithdjango.com",
+      "company_url": "https://tonies.com",
+      "image_url": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tonies.com&size=128",
+      "dedupe_key": "software engineer production systems|tonies"
     }
   ]
 }
